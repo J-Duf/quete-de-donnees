@@ -1,0 +1,3 @@
+fichier,titre_origine,date_heure_dosage,instrument,longueur_onde_debut_nm,longueur_onde_fin_nm,bande_passante_nm,pas_nm,gain_automatique,temps_moyennage_s
+spectres-jaune.csv,manipulation CF,2025-02-19 09:59:59,Spectrophotomètre EASYSPEC S/N: 83004895,350,750,5,1,yes,0.1
+spectres-vert.csv,ajout dosés VERT,2025-02-19 10:36:10,Spectrophotomètre EASYSPEC S/N: 83004872,350,750,5,1,yes,0.1

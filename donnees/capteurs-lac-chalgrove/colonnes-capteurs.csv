@@ -1,0 +1,14 @@
+colonne,libelle_origine,unite,numero_serie_capteur
+cond,Cond µS/cm,µS/cm,18L109169
+nLF_cond,nLF Cond µS/cm,µS/cm,18L109169
+perc_ODO,ODO % sat,% sat,19A106369
+perc_local_ODO,ODO % local,% local,19A106369
+ODO_conc,ODO mg/L,mg/L,19A106369
+sal,Sal psu,psu,18L109169
+sp_cond,SpCond µS/cm,µS/cm,18L109169
+TDS,TDS mg/L,mg/L,18L109169
+pH,pH,,19A106533
+pH_mV,pH mV,mV,19A106533
+temp,Temp °C,°C,18L109169
+battery,Battery V,V,19A106998
+cable_pwr,Cable Pwr V,V,19A106998
