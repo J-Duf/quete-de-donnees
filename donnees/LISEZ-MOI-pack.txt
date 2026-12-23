@@ -1,18 +1,20 @@
-﻿PACK DE DÉMARRAGE — Quête de données
+﻿PACK DE DÉMARRAGE COMPLET (R + SQL + Python) — Quête de données
 ==========================================
 Les données de ce pack sont FICTIVES (aucune mesure réelle, aucune personne réelle).
 Le site ne lance jamais ton code : ce pack te sert à avoir, chez toi, de quoi tester les commandes de la page « Ma console ».
+Ce pack contient TOUT ce qu'il faut pour les trois pistes. Tu ne veux travailler qu'avec une piste ? La page « Jeux de données » du site propose aussi un pack par piste (R, SQL, Python).
 
 CE QU'IL Y A DANS LE PACK
   labo.sql ................ la petite base du laboratoire (3 tables) pour SQL
   labo-chercheurs.csv, labo-echantillons.csv, labo-mesures.csv
                             les mêmes tableaux en CSV
   charger-labo.R .......... charge ces CSV dans R (aucun package à installer)
+  charger-labo.py ......... charge ces CSV dans Python avec pandas (pip install pandas)
   exercices-excel\ ....... 6 fichiers pour s'entraîner à importer (Excel brouillon, Excel propre, CSV français)
 
 1. DÉCOMPRESSER LE PACK (Windows 11)
   Fais un clic droit sur le fichier .zip, puis « Extraire tout… », puis « Extraire ».
-  Travaille dans le dossier obtenu, PAS dans le .zip : R et SQLite ne retrouvent pas les fichiers à l'intérieur d'un .zip.
+  Travaille dans le dossier obtenu, PAS dans le .zip : R, Python et SQLite ne retrouvent pas les fichiers à l'intérieur d'un .zip.
 
 2. POUR R
   a) Ouvre RStudio. Menu « Session » → « Set Working Directory » → « Choose Directory… », choisis le dossier extrait.
@@ -20,7 +22,14 @@ CE QU'IL Y A DANS LE PACK
   c) Les tableaux chercheurs, echantillons, mesures existent maintenant. Tape par exemple :   head(x = chercheurs, n = 6)
   Pas encore de R ? La leçon « Installer R et RStudio » du site explique les étapes.
 
-3. POUR SQL (SQLite)
+3. POUR PYTHON
+  a) Une seule fois, dans une invite de commandes :   pip install pandas   (et   pip install openpyxl   pour lire les fichiers Excel)
+  b) Dans l'invite de commandes, place-toi dans le dossier extrait (cd) puis tape :   python charger-labo.py
+     Ou ouvre charger-labo.py dans VS Code / Spyder et lance-le.
+  c) Les tableaux chercheurs, echantillons, mesures existent maintenant (objets pandas). Tape par exemple :   print(chercheurs.head(n=6))
+  Pas encore de Python ? Les leçons « Démarrer avec Python » du site expliquent l'installation.
+
+4. POUR SQL (SQLite)
   Option A — DB Browser for SQLite (gratuit, avec une interface) :
     Fichier → Nouvelle base de données… (nomme-la labo.db), ferme la fenêtre de création de table,
     puis Fichier → Importer → Base de données depuis un fichier SQL… et choisis labo.sql.
@@ -30,8 +39,8 @@ CE QU'IL Y A DANS LE PACK
     sqlite3 labo.db                       (l'ouvre ; puis tape  .headers on  et  .mode column  pour des résultats lisibles)
   Pour repartir d'une base neuve : supprime labo.db et recommence.
 
-4. LES FICHIERS D'ENTRAÎNEMENT À L'IMPORT
+5. LES FICHIERS D'ENTRAÎNEMENT À L'IMPORT
   Le dossier exercices-excel contient : brouillon.xlsx, propre.xlsx, mesures-fr.csv, classeurs-multi.xlsx, deux-tableaux.xlsx, entetes-multiples.xlsx.
-  Ils servent aux leçons d'import (Excel avec titre fusionné et virgules décimales, CSV avec « ; »).
+  Ils servent aux leçons d'import (Excel avec titre fusionné et virgules décimales, CSV avec « ; ») en R et en Python.
 
 Besoin d'aide ? Colle ton message d'erreur dans la page « Erreurs » du site : elle l'explique sans rien exécuter.

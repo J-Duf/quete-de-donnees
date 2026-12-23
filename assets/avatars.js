@@ -27,6 +27,9 @@
     fleur: () => '<g transform="translate(66 28)"><g fill="#f9a8d4"><circle cx="0" cy="-6" r="4.4"/><circle cx="5.7" cy="-1.9" r="4.4"/><circle cx="3.5" cy="4.9" r="4.4"/><circle cx="-3.5" cy="4.9" r="4.4"/><circle cx="-5.7" cy="-1.9" r="4.4"/></g><circle r="3.4" fill="#fde047"/></g>',
     'lunettes-labo': () => '<path d="M31 41 Q50 36 69 41 L69 51 Q50 55 31 51Z" fill="#bae6fd" fill-opacity=".4" stroke="#0f766e" stroke-width="2.4" stroke-linejoin="round"/><path d="M28 44 H31 M69 44 H72" stroke="#0f766e" stroke-width="2.4" stroke-linecap="round"/><path d="M36 43 L43 42" stroke="#fff" stroke-width="1.6" stroke-linecap="round" opacity=".8"/>',
     noeud: () => '<path d="M50 73 L40 68 L40 79Z M50 73 L60 68 L60 79Z" fill="#7c3aed"/><circle cx="50" cy="73" r="3" fill="#5b21b6"/>',
+    // le CODEUR : grosses lunettes de nerd (monture épaisse, pont réparé au ruban adhésif) et ordinateur portable ouvert devant lui (on voit le dos de l'écran)
+    'lunettes-nerd': () => '<g fill="rgba(255,255,255,.22)" stroke="#111827" stroke-width="3.6" stroke-linejoin="round"><rect x="30" y="39" width="18" height="14" rx="3"/><rect x="52" y="39" width="18" height="14" rx="3"/></g><path d="M48 44 H52" stroke="#111827" stroke-width="3.4"/><rect x="46.6" y="41.5" width="6.8" height="5.2" rx=".8" fill="#fde68a" stroke="#d6b656" stroke-width=".6"/><path d="M34 43 L40 42 M56 43 L62 42" stroke="#fff" stroke-width="1.5" stroke-linecap="round" opacity=".7"/>',
+    ordinateur: () => '<rect x="27" y="73" width="46" height="25" rx="3.5" fill="#cbd5e1" stroke="#94a3b8" stroke-width="1.5"/><circle cx="50" cy="85.5" r="3.4" fill="#f1f5f9" stroke="#94a3b8" stroke-width=".8"/><rect x="20" y="97" width="60" height="3.6" rx="1.8" fill="#94a3b8"/>',
     bonnet: () => '<path d="M29 40 Q30 18 50 18 Q70 18 71 40 Z" fill="#c4502b"/><rect x="28" y="36" width="44" height="8" rx="4" fill="#9a3412"/><circle cx="50" cy="15" r="5" fill="#fde68a"/>',
     chapeau: () => '<path d="M22 36 Q50 42 78 36 L72 32 Q50 36 28 32Z" fill="#4c1d95"/><path d="M32 33 L50 2 L68 33 Q50 38 32 33Z" fill="#6d28d9"/><circle cx="50" cy="20" r="2.4" fill="#fde047"/>',
     couronne: () => '<path d="M32 28 L36 12 L44 22 L50 8 L56 22 L64 12 L68 28Z" fill="#facc15" stroke="#b45309" stroke-width="1.8" stroke-linejoin="round"/>',
@@ -80,13 +83,14 @@
   // Mesuré sur les dessins (outils/essais-accessoires.mjs) : les yeux vont de y 24 (grenouille) à y 42 (licorne), donc une coiffe à taille fixe cachait les yeux ou sortait du cadre.
   const TETE_ANIMAL = { chat: [34, 1], renard: [34, 1], grenouille: [20, .8], hibou: [28, 1], licorne: [34, 1], panda: [34, 1], dragon: [30, 1], pieuvre: [30, 1], robot: [26, 1], boulette: [23, 1] };
   const BAS_ANIMAL = { chat: 73, renard: 79, grenouille: 78, hibou: 80, licorne: 79, panda: 76, dragon: 79, pieuvre: 78, robot: 71, boulette: 83 };
-  const YEUX_ANIMAL = { chat: 44, renard: 44, grenouille: 30, hibou: 38, licorne: 47, pieuvre: 41, robot: 38, boulette: 36 }, LUNETTES = new Set(['lunettes', 'lunettes-rondes', 'lunettes-labo']);   // y du milieu des yeux : les lunettes se posent dessus
+  const YEUX_ANIMAL = { chat: 44, renard: 44, grenouille: 30, hibou: 38, licorne: 47, pieuvre: 41, robot: 38, boulette: 36 }, LUNETTES = new Set(['lunettes', 'lunettes-rondes', 'lunettes-labo', 'lunettes-nerd']);   // y du milieu des yeux : les lunettes se posent dessus
   const COIFFE = { chapeau: [37, 2, .85], couronne: [28, 8, 1.1], bonnet: [40, 10, 1.05], 'casque-chantier': [39, 16, 1.1] };   // [y de la base, y du sommet, taille voulue] dans le dessin humain
   const habille = (acc, comp) => {
     if (acc === 'blouse') return BLOUSE_ANIMAL;
     if (!ACCESSOIRES[acc] || acc === 'aucun') return '';
     if (COIFFE[acc]) { const [L, m] = TETE_ANIMAL[comp] || [30, 1], [yb, yh, s0] = COIFFE[acc], t = Math.min(s0 * m, (L - 1) / (yb - yh)); return `<g transform="translate(50 ${L}) scale(${t.toFixed(3)}) translate(-50 -${yb})">${ACCESSOIRES[acc]()}</g>`; }
     if (LUNETTES.has(acc)) { const y = YEUX_ANIMAL[comp] || 46; return `<g transform="translate(50 ${y}) scale(1.45) translate(-50 -45.5)">${ACCESSOIRES[acc]()}</g>`; }
+    if (acc === 'ordinateur') return ACCESSOIRES[acc]();   // posé en bas du cadre, devant le buste de l'animal
     if (acc === 'echarpe') { const y = Math.min(77, (BAS_ANIMAL[comp] || 76) - 6); return `<g transform="translate(50 ${y}) scale(1.1) translate(-50 -78)">${ACCESSOIRES[acc]()}</g>`; }
     return `<g transform="translate(50 46) scale(1.45) translate(-50 -46)">${ACCESSOIRES[acc]()}</g>`;
   };

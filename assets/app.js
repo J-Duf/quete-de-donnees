@@ -54,6 +54,22 @@
     return liste[h % liste.length];
   }
 
+  // défi du jour tiré d'une banque DÉDIÉE (assets/defis.js : sans répétition) ; une seule récompense par question (bonus « defi:<id> »)
+  function defiBanque(zone, banque) {
+    const D = window.QDDDefis, auj = aujourdhui(), d = D.tirer(banque, D.numeroDuJour(auj)), cle = 'defi:' + d.id, fait = () => lire().bonus.some((b) => b.id === cle);
+    const explic = `<p class="explic">${esc(d.explication).replace(/`([^`]+)`/g, '<code>$1</code>')}</p>`, code = d.code ? `<pre class="code"><code>${esc(d.code)}</code></pre>` : '';
+    const entete = `<h2>${ico('dices')} Défi du jour <span class="badge">XP ×${cfg.regles.defiMultiplicateur}</span></h2><p><strong>${esc(d.question)}</strong></p>${code}`;
+    if (fait()) { zone.innerHTML = `${entete}<p class="retour ok">✔ Déjà relevé aujourd'hui : « ${esc(d.choix[d.bonne])} ».</p>${explic}<p class="meta">Un nouveau défi demain.</p>`; return; }
+    zone.innerHTML = `${entete}<form class="choix-defi">${D.ordreChoix(d, auj).map((i) => `<label class="case"><input type="radio" name="dj" value="${i}"> ${esc(d.choix[i])}</label>`).join('')}<p><button type="submit" class="btn">Valider</button></p></form><p class="retour" aria-live="polite"></p>`;
+    zone.querySelector('form').addEventListener('submit', (ev) => {
+      ev.preventDefault(); const c = zone.querySelector('input[name=dj]:checked'), r = zone.querySelector('.retour'); if (!c) { r.className = 'retour ko'; r.textContent = 'Choisis une réponse.'; return; }
+      if (Number(c.value) !== d.bonne) { r.className = 'retour ko'; r.textContent = "✖ Pas tout à fait : réessaie (tu peux changer de réponse)."; return; }
+      const e = lire(), avant = snap(e), t = new Date().toISOString(), xp = cfg.xp.qcm * cfg.regles.defiMultiplicateur, gains = [[`Défi du jour (×${cfg.regles.defiMultiplicateur})`, xp]];
+      if (!e.bonus.some((b) => b.id === cle)) { e.bonus.push({ id: cle, p: PISTE, xp, raison: 'Défi du jour', t }); jourEtSerie(e, PISTE, t, gains); ecrire(e); toast(`<b>+${gains.reduce((s, x) => s + x[1], 0)} XP</b><br>${gains.map((x) => `${esc(x[0])} : +${x[1]}`).join('<br>')}`, gains.length > 1); const apres = snap(e); if (apres.g > avant.g || pistes.some((p) => apres.p[p] > avant.p[p])) setTimeout(() => felicitations(avant, apres), 700); maj(); }
+      zone.innerHTML = `${entete}<p class="retour ok">✔ Bonne réponse : « ${esc(d.choix[d.bonne])} ».</p>${explic}<p class="meta">Un nouveau défi demain.</p>`;
+    });
+  }
+
   // ---------- profil appliqué à la page ----------
   const AMB_VARS = ['--bg', '--panel', '--ink', '--muted', '--line', '--accent-vif', '--code-bg', '--ok', '--ok-soft', '--warn', '--warn-soft', '--bad', '--bad-soft'];
   function appliquerProfil(e) {
@@ -313,8 +329,9 @@
     document.querySelectorAll('[data-groupe]').forEach((g) => { g.hidden = ![...g.querySelectorAll('[data-item]')].some((x) => !x.hidden); });
   }
   const rch = document.querySelector('[data-recherche]'); if (rch) rch.addEventListener('input', filtrer);
-  const dfi = document.querySelector('[data-defi]');
-  if (dfi) { const liste = exos().filter((x) => !PISTE || x.piste === PISTE), x = defiDuJour(liste); if (x) { const ok = (lire().ex[x.id] || {}).ok, dossier = PISTE ? '' : x.piste + '/'; dfi.innerHTML = `<h2>${ico('dices')} Défi du jour <span class="badge">XP ×${cfg.regles.defiMultiplicateur}</span></h2><p><strong>${esc(x.question)}</strong></p><p class="meta">${x.piste.toUpperCase()} · leçon : ${esc(x.moduleTitre)} · ${ok ? '✔ déjà réussi' : 'à relever'}</p><a class="btn" href="${dossier}entrainement.html#${x.id}">Relever le défi</a>`; } }
+  const dfi = document.querySelector('[data-defi]'), banqueDefis = (cfg.defis || []).filter((d) => d.piste === PISTE);
+  if (dfi && banqueDefis.length) defiBanque(dfi, banqueDefis);   // banque dédiée (retour de Jean) ; sinon repli : un exercice de leçon
+  else if (dfi) { const liste = exos().filter((x) => !PISTE || x.piste === PISTE), x = defiDuJour(liste); if (x) { const ok = (lire().ex[x.id] || {}).ok, dossier = PISTE ? '' : x.piste + '/'; dfi.innerHTML = `<h2>${ico('dices')} Défi du jour <span class="badge">XP ×${cfg.regles.defiMultiplicateur}</span></h2><p><strong>${esc(x.question)}</strong></p><p class="meta">${x.piste.toUpperCase()} · leçon : ${esc(x.moduleTitre)} · ${ok ? '✔ déjà réussi' : 'à relever'}</p><a class="btn" href="${dossier}entrainement.html#${x.id}">Relever le défi</a>`; } }
   const lecon = document.body.dataset.lecon; if (lecon) { const e = lire(); e.dernier[PISTE] = { href: location.pathname, titre: document.body.dataset.titre, id: lecon }; e.dernier._ = e.dernier[PISTE]; ecrire(e); }
   if (location.hash && !location.hash.startsWith('#reprise=')) { const t = document.getElementById(location.hash.slice(1)); if (t) setTimeout(() => t.scrollIntoView({ block: 'center' }), 50); }
   repriseDepuisLien(); maj(); filtrer(); messagesEtat();

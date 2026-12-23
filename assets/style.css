@@ -508,3 +508,9 @@ nav.pistes a,.logo,header.site .stats>*,header.site form.recherche input,header.
 .panneau-retours ul.retours{list-style:none;padding:0;margin:.6rem 0;display:grid;gap:.7rem}
 .panneau-retours ul.retours li{border:1px solid var(--line,#d6dcec);border-radius:12px;padding:.7rem .9rem}
 .panneau-retours ul.retours li p{white-space:pre-wrap;margin:.4rem 0 .6rem}
+.pack .packs{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:.8rem;margin:.8rem 0}
+.pack .packs .fiche{margin:0}
+/* T-14 : bandeau du haut moins haut — la recherche tient sur la ligne du haut, plus de barre de défilement sous les onglets, marges resserrées */
+nav.onglets{scrollbar-width:none}nav.onglets::-webkit-scrollbar{display:none}
+@media(min-width:701px){.rech-entete{flex:0 1 150px;height:30px}header.site .in{padding:6px 16px;gap:4px 14px}header.site .in.sous{padding-top:0;padding-bottom:4px}nav.onglets a{padding:6px 12px}}
+@media(min-width:1101px){.rech-entete{order:1;flex-basis:140px}header.site .in .stats{order:2;gap:5px}header.site .in .stats span{padding:2px 8px}}
