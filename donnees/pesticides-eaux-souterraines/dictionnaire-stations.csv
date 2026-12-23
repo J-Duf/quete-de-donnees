@@ -1,0 +1,27 @@
+champ,contenu
+CD_STATION,Identifiant national de la station de mesure
+NUM_COM,Code INSEE de la commune d’implantation
+NOM_COM,Nom de la commune d’implantation
+NUM_DEP,N° du département d’implantation
+codagence,Code de l'agence de l'eau
+ALTITUDE,Altitude du point d'eau en mètre
+PROFONDEUR_MAXI_POINT,Profondeur maximale du point d'eau en mètre
+Unité_coord_fictifs,Unité de coordonnées fictives (= unité surfacique intersection de la surface commune et de la surface de la masse d'eau rattachée à la station) (information donnée à titre indicatif)
+X_FICT_L93,Coordonnée X attribuée au hasard dans l'unité de coordonnées fictives (en Lambert 93) (peut être utilisée pour les analyses à la station)
+Y_FICT_L93,Coordonnée Y attribuée au hasard dans l'unité de coordonnées fictives (en Lambert 93) (peut être utilisée pour les analyses à la station)
+CD_ME_v2,Code de la première masse d'eau (au maximum une station peut être reliée aux deux masses d'eau du référentiel V2) affectée dans ADES (à relier au champ NIVEAU du fichier spatial .shp) (peut être utilisé pour les analyses en 3D)
+CD_ME_niv1_surf,"Code de la première masse d'eau ( = Niveau 1) rencontrée depuis la surface  (cette intersection peut être utilisée pour les analyses 2D, par exemple en évolution)"
+reseau2009,"Code réseau mis à jour d’après ADES pour les années 2007 à 2009 (RCS, RCO seul, hors RCS et RCO)"
+reseau2010,"Code réseau mis à jour d’après ADES,  extraction données 2010 (RCSseul, RCOseul, RCS/RCO)"
+reseau2011,"Code réseau mis à jour d’après ADES, extraction données 2011 (RCSseul, RCOseul, RCS/RCO)"
+reseau2012,"Code réseau mis à jour d’après ADES, extraction données 2012 (RCSseul, RCOseul, RCS/RCO)"
+reseau2013,"Code réseau mis à jour d’après ADES, extraction données 2013 (RCSseul, RCOseul, RCS/RCO)"
+reseau2014,"Code réseau mis à jour d’après ADES, extraction données 2012 (RCSseul, RCOseul, RCS/RCO)"
+fi_ma_2007,Oui si présence au moins d'une analyse quantifiée en 2007
+fi_ma_2008,Oui si présence au moins d'une analyse quantifiée en 2008
+fi_ma_2009,Oui si présence au moins d'une analyse quantifiée en 2009
+fi_ma_2010,Oui si présence au moins d'une analyse quantifiée en 2010
+fi_ma_2011,Oui si présence au moins d'une analyse quantifiée en 2011
+fi_ma_2012,Oui si présence au moins d'une analyse quantifiée en 2012
+fi_ma_2013,Oui si présence au moins d'une analyse quantifiée en 2013
+fi_ma_2014,Oui si présence au moins d'une analyse quantifiée en 2014

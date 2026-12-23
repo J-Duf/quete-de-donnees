@@ -28,8 +28,10 @@
         c.dataset.etat = x.etat; c.querySelector('.st').textContent = ICONE[x.etat]; const s = c.querySelector('[data-statut-lecon]'); s.textContent = x.etat === 'en-cours' ? `en cours (${x.n}/${x.total})` : ETAT[x.etat]; s.className = 'etat ' + (x.etat === 'fait' ? 'ok' : x.etat === 'en-cours' ? 'cours' : 'plus');
         faitesTot += x.etat === 'fait' ? 1 : 0; totTot++; if (x.etat !== 'fait') minutes += x.l.duree * (1 - x.n / x.total);
       });
-      if (stM === 'en-cours') li.querySelector('details.lecons').open = true;
+      if (stM === 'en-cours' && !li.dataset.ouvert) { li.querySelector('details.module-detail').open = true; li.dataset.ouvert = '1'; }
     }
+    // cartes de la grille « Leçons » : même état que la carte du parcours
+    for (const p of Object.keys(plan)) for (const m of plan[p]) for (const l of m.lecons) { const c = document.querySelector(`[data-lecon-grille="${l.id}"]`); if (!c) continue; const x = etatLecon(e, p, l), s = c.querySelector('[data-statut-grille]'); s.textContent = x.etat === 'en-cours' ? `en cours (${x.n}/${x.total})` : ETAT[x.etat]; s.className = 'etat ' + (x.etat === 'fait' ? 'ok' : x.etat === 'en-cours' ? 'cours' : 'plus'); c.dataset.etat = x.etat; }
     // conseils d'ordre : « fait » ou « pas encore fait » (jamais un verrou)
     document.querySelectorAll('[data-prereq]').forEach((s) => { const li = s.closest('[data-module]'), p = li.dataset.piste, ids = s.dataset.prereq.split(',').filter(Boolean), ok = ids.every((i) => etatModule[p + ':' + i] === 'fait'); s.textContent = ids.length ? (ok ? '· ✔ déjà fait' : '· pas encore fait') : ''; });
     // reprendre où j'en étais
@@ -38,13 +40,14 @@
       const pist = document.body.dataset.piste, d = pist ? e.dernier[pist] : e.dernier._, h = d && d.href;
       let cible = null;
       if (d && h) { const p = d.href.match(/\/(r|sql)\/lecons\//)?.[1] || pist, l = plan[p]?.flatMap((m) => m.lecons).find((x) => x.id === d.id); if (l) { const s = etatLecon(e, p, l); if (s.etat !== 'fait') cible = { p, l, s }; } }
-      if (cible) { const url = racine(cible.p) + `lecons/${cible.l.id}.html#etape-${cible.s.etape}`; zone.innerHTML = `<p class="reprendre-t">↩ Reprendre où tu en étais</p><p><b>${Q.esc(cible.l.titre)}</b> — étape ${cible.s.etape + 1} sur ${cible.s.total}${cible.l.etapes[cible.s.etape] ? ' : ' + Q.esc(cible.l.etapes[cible.s.etape].titre) : ''}</p><div class="barre" aria-hidden="true"><i style="width:${Math.round(100 * cible.s.n / cible.s.total)}%"></i></div><p><a class="btn" href="${url}">Reprendre</a></p>`; zone.hidden = false; }
+      if (cible) { zone.innerHTML = Q.carteReprise({ ...d, nb: cible.s.total, etape: cible.s.etape, etapeTitre: cible.l.etapes[cible.s.etape]?.titre || d.etapeTitre }); zone.style.setProperty('--c', d.couleur || ''); zone.hidden = false; }
       else zone.hidden = true;
     }
     const r = document.querySelector('[data-resume]');
     if (r) r.innerHTML = totTot ? `<b>${faitesTot}</b> leçon${faitesTot > 1 ? 's' : ''} terminée${faitesTot > 1 ? 's' : ''} sur ${totTot} · environ <b>${Math.round(minutes)}</b> min restantes` : '';
     Q.filtrer();
   }
+  document.addEventListener('click', (ev) => { const t = ev.target.closest('.module-titre, .module-resume'); if (t) { const d = t.closest('.module-carte').querySelector('details.module-detail'); d.open = !d.open; } });
   document.addEventListener('qdd:maj', maj); maj();
-  if (location.hash) { const t = document.getElementById(location.hash.slice(1)); if (t && t.matches('[data-module]')) { const d = t.querySelector('details.lecons'); if (d) d.open = true; } }
+  if (location.hash) { const t = document.getElementById(location.hash.slice(1)); if (t && t.matches('[data-module]')) { const d = t.querySelector('details.module-detail'); if (d) d.open = true; } }
 })();

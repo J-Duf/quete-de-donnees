@@ -13,13 +13,14 @@
   const exosReussis = (k) => { const e = Q.lire(), x = plan.etapes[k]; return x.ex.length > 0 && x.ex.every((i) => (e.ex[i] || {}).ok); };
   function enregistrer(i) {
     const e = Q.lire(), st = e.lecons[cle] || (e.lecons[cle] = { etape: 0, faites: [] });
-    st.etape = i; e.dernier[P] = { href: location.pathname, titre: plan.titre, id: plan.id, etape: i, nb: N, etapeTitre: plan.etapes[i].titre }; e.dernier._ = e.dernier[P]; Q.ecrire(e);
+    st.etape = i; e.dernier[P] = { href: location.pathname, titre: plan.titre, id: plan.id, module: plan.moduleTitre, couleur: plan.couleur, etape: i, nb: N, etapeTitre: plan.etapes[i].titre }; e.dernier._ = e.dernier[P]; Q.ecrire(e);
   }
   function afficher(i, { focus } = {}) {
     i = Math.max(0, Math.min(N - 1, i)); const change = i !== cur; cur = i;
     sections.forEach((s, k) => s.classList.toggle('active', k === i));
     barre.setAttribute('aria-valuenow', String(i + 1)); barre.firstElementChild.style.width = Math.round(100 * (i + 1) / N) + '%';
-    titre.querySelector('.et-pos').textContent = `Étape ${i + 1} sur ${N}`; titre.querySelector('.et-nom').textContent = plan.etapes[i].titre; pos.textContent = `${i + 1} / ${N}`;
+    titre.querySelector('.et-pos').textContent = i === 0 ? 'Présentation' : i === N - 1 ? 'Bilan' : `Étape ${i} sur ${N - 2}`;   // T-10 : le compteur est celui annoncé (Présentation et Bilan encadrent les étapes)
+     titre.querySelector('.et-nom').textContent = plan.etapes[i].titre; pos.textContent = `${i + 1} / ${N}`;
     prec.disabled = i === 0; suiv.hidden = i === N - 1; document.querySelector('.lecon-nav').classList.toggle('fin', i === N - 1);
     history.replaceState(null, '', '#etape-' + i); enregistrer(i);
     if (i === N - 1) { Q.validerEtape(P, plan, N - 1); Q.verifierLecon(P, plan); }

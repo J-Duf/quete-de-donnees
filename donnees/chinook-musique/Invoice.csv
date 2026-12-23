@@ -1,0 +1,413 @@
+InvoiceId,CustomerId,InvoiceDate,BillingCity,BillingState,BillingCountry,Total
+1,2,2021-01-01,Stuttgart,,Germany,1.98
+2,4,2021-01-02,Oslo,,Norway,3.96
+3,8,2021-01-03,Brussels,,Belgium,5.94
+4,14,2021-01-06,Edmonton,AB,Canada,8.91
+5,23,2021-01-11,Boston,MA,USA,13.86
+6,37,2021-01-19,Frankfurt,,Germany,0.99
+7,38,2021-02-01,Berlin,,Germany,1.98
+8,40,2021-02-01,Paris,,France,1.98
+9,42,2021-02-02,Bordeaux,,France,3.96
+10,46,2021-02-03,Dublin,Dublin,Ireland,5.94
+11,52,2021-02-06,London,,United Kingdom,8.91
+12,2,2021-02-11,Stuttgart,,Germany,13.86
+13,16,2021-02-19,Mountain View,CA,USA,0.99
+14,17,2021-03-04,Redmond,WA,USA,1.98
+15,19,2021-03-04,Cupertino,CA,USA,1.98
+16,21,2021-03-05,Reno,NV,USA,3.96
+17,25,2021-03-06,Madison,WI,USA,5.94
+18,31,2021-03-09,Halifax,NS,Canada,8.91
+19,40,2021-03-14,Paris,,France,13.86
+20,54,2021-03-22,Edinburgh ,,United Kingdom,0.99
+21,55,2021-04-04,Sidney,NSW,Australia,1.98
+22,57,2021-04-04,Santiago,,Chile,1.98
+23,59,2021-04-05,Bangalore,,India,3.96
+24,4,2021-04-06,Oslo,,Norway,5.94
+25,10,2021-04-09,São Paulo,SP,Brazil,8.91
+26,19,2021-04-14,Cupertino,CA,USA,13.86
+27,33,2021-04-22,Yellowknife,NT,Canada,0.99
+28,34,2021-05-05,Lisbon,,Portugal,1.98
+29,36,2021-05-05,Berlin,,Germany,1.98
+30,38,2021-05-06,Berlin,,Germany,3.96
+31,42,2021-05-07,Bordeaux,,France,5.94
+32,48,2021-05-10,Amsterdam,VV,Netherlands,8.91
+33,57,2021-05-15,Santiago,,Chile,13.86
+34,12,2021-05-23,Rio de Janeiro,RJ,Brazil,0.99
+35,13,2021-06-05,Brasília,DF,Brazil,1.98
+36,15,2021-06-05,Vancouver,BC,Canada,1.98
+37,17,2021-06-06,Redmond,WA,USA,3.96
+38,21,2021-06-07,Reno,NV,USA,5.94
+39,27,2021-06-10,Tucson,AZ,USA,8.91
+40,36,2021-06-15,Berlin,,Germany,13.86
+41,50,2021-06-23,Madrid,,Spain,0.99
+42,51,2021-07-06,Stockholm,,Sweden,1.98
+43,53,2021-07-06,London,,United Kingdom,1.98
+44,55,2021-07-07,Sidney,NSW,Australia,3.96
+45,59,2021-07-08,Bangalore,,India,5.94
+46,6,2021-07-11,Prague,,Czech Republic,8.91
+47,15,2021-07-16,Vancouver,BC,Canada,13.86
+48,29,2021-07-24,Toronto,ON,Canada,0.99
+49,30,2021-08-06,Ottawa,ON,Canada,1.98
+50,32,2021-08-06,Winnipeg,MB,Canada,1.98
+51,34,2021-08-07,Lisbon,,Portugal,3.96
+52,38,2021-08-08,Berlin,,Germany,5.94
+53,44,2021-08-11,Helsinki,,Finland,8.91
+54,53,2021-08-16,London,,United Kingdom,13.86
+55,8,2021-08-24,Brussels,,Belgium,0.99
+56,9,2021-09-06,Copenhagen,,Denmark,1.98
+57,11,2021-09-06,São Paulo,SP,Brazil,1.98
+58,13,2021-09-07,Brasília,DF,Brazil,3.96
+59,17,2021-09-08,Redmond,WA,USA,5.94
+60,23,2021-09-11,Boston,MA,USA,8.91
+61,32,2021-09-16,Winnipeg,MB,Canada,13.86
+62,46,2021-09-24,Dublin,Dublin,Ireland,0.99
+63,47,2021-10-07,Rome,RM,Italy,1.98
+64,49,2021-10-07,Warsaw,,Poland,1.98
+65,51,2021-10-08,Stockholm,,Sweden,3.96
+66,55,2021-10-09,Sidney,NSW,Australia,5.94
+67,2,2021-10-12,Stuttgart,,Germany,8.91
+68,11,2021-10-17,São Paulo,SP,Brazil,13.86
+69,25,2021-10-25,Madison,WI,USA,0.99
+70,26,2021-11-07,Fort Worth,TX,USA,1.98
+71,28,2021-11-07,Salt Lake City,UT,USA,1.98
+72,30,2021-11-08,Ottawa,ON,Canada,3.96
+73,34,2021-11-09,Lisbon,,Portugal,5.94
+74,40,2021-11-12,Paris,,France,8.91
+75,49,2021-11-17,Warsaw,,Poland,13.86
+76,4,2021-11-25,Oslo,,Norway,0.99
+77,5,2021-12-08,Prague,,Czech Republic,1.98
+78,7,2021-12-08,Vienne,,Austria,1.98
+79,9,2021-12-09,Copenhagen,,Denmark,3.96
+80,13,2021-12-10,Brasília,DF,Brazil,5.94
+81,19,2021-12-13,Cupertino,CA,USA,8.91
+82,28,2021-12-18,Salt Lake City,UT,USA,13.86
+83,42,2021-12-26,Bordeaux,,France,0.99
+84,43,2022-01-08,Dijon,,France,1.98
+85,45,2022-01-08,Budapest,,Hungary,1.98
+86,47,2022-01-09,Rome,RM,Italy,3.96
+87,51,2022-01-10,Stockholm,,Sweden,6.94
+88,57,2022-01-13,Santiago,,Chile,17.91
+89,7,2022-01-18,Vienne,,Austria,18.86
+90,21,2022-01-26,Reno,NV,USA,0.99
+91,22,2022-02-08,Orlando,FL,USA,1.98
+92,24,2022-02-08,Chicago,IL,USA,1.98
+93,26,2022-02-09,Fort Worth,TX,USA,3.96
+94,30,2022-02-10,Ottawa,ON,Canada,5.94
+95,36,2022-02-13,Berlin,,Germany,8.91
+96,45,2022-02-18,Budapest,,Hungary,21.86
+97,59,2022-02-26,Bangalore,,India,1.99
+98,1,2022-03-11,São José dos Campos,SP,Brazil,3.98
+99,3,2022-03-11,Montréal,QC,Canada,3.98
+100,5,2022-03-12,Prague,,Czech Republic,3.96
+101,9,2022-03-13,Copenhagen,,Denmark,5.94
+102,15,2022-03-16,Vancouver,BC,Canada,9.91
+103,24,2022-03-21,Chicago,IL,USA,15.86
+104,38,2022-03-29,Berlin,,Germany,0.99
+105,39,2022-04-11,Paris,,France,1.98
+106,41,2022-04-11,Lyon,,France,1.98
+107,43,2022-04-12,Dijon,,France,3.96
+108,47,2022-04-13,Rome,RM,Italy,5.94
+109,53,2022-04-16,London,,United Kingdom,8.91
+110,3,2022-04-21,Montréal,QC,Canada,13.86
+111,17,2022-04-29,Redmond,WA,USA,0.99
+112,18,2022-05-12,New York,NY,USA,1.98
+113,20,2022-05-12,Mountain View,CA,USA,1.98
+114,22,2022-05-13,Orlando,FL,USA,3.96
+115,26,2022-05-14,Fort Worth,TX,USA,5.94
+116,32,2022-05-17,Winnipeg,MB,Canada,8.91
+117,41,2022-05-22,Lyon,,France,13.86
+118,55,2022-05-30,Sidney,NSW,Australia,0.99
+119,56,2022-06-12,Buenos Aires,,Argentina,1.98
+120,58,2022-06-12,Delhi,,India,1.98
+121,1,2022-06-13,São José dos Campos,SP,Brazil,3.96
+122,5,2022-06-14,Prague,,Czech Republic,5.94
+123,11,2022-06-17,São Paulo,SP,Brazil,8.91
+124,20,2022-06-22,Mountain View,CA,USA,13.86
+125,34,2022-06-30,Lisbon,,Portugal,0.99
+126,35,2022-07-13,Porto,,Portugal,1.98
+127,37,2022-07-13,Frankfurt,,Germany,1.98
+128,39,2022-07-14,Paris,,France,3.96
+129,43,2022-07-15,Dijon,,France,5.94
+130,49,2022-07-18,Warsaw,,Poland,8.91
+131,58,2022-07-23,Delhi,,India,13.86
+132,13,2022-07-31,Brasília,DF,Brazil,0.99
+133,14,2022-08-13,Edmonton,AB,Canada,1.98
+134,16,2022-08-13,Mountain View,CA,USA,1.98
+135,18,2022-08-14,New York,NY,USA,3.96
+136,22,2022-08-15,Orlando,FL,USA,5.94
+137,28,2022-08-18,Salt Lake City,UT,USA,8.91
+138,37,2022-08-23,Frankfurt,,Germany,13.86
+139,51,2022-08-31,Stockholm,,Sweden,0.99
+140,52,2022-09-13,London,,United Kingdom,1.98
+141,54,2022-09-13,Edinburgh ,,United Kingdom,1.98
+142,56,2022-09-14,Buenos Aires,,Argentina,3.96
+143,1,2022-09-15,São José dos Campos,SP,Brazil,5.94
+144,7,2022-09-18,Vienne,,Austria,8.91
+145,16,2022-09-23,Mountain View,CA,USA,13.86
+146,30,2022-10-01,Ottawa,ON,Canada,0.99
+147,31,2022-10-14,Halifax,NS,Canada,1.98
+148,33,2022-10-14,Yellowknife,NT,Canada,1.98
+149,35,2022-10-15,Porto,,Portugal,3.96
+150,39,2022-10-16,Paris,,France,5.94
+151,45,2022-10-19,Budapest,,Hungary,8.91
+152,54,2022-10-24,Edinburgh ,,United Kingdom,13.86
+153,9,2022-11-01,Copenhagen,,Denmark,0.99
+154,10,2022-11-14,São Paulo,SP,Brazil,1.98
+155,12,2022-11-14,Rio de Janeiro,RJ,Brazil,1.98
+156,14,2022-11-15,Edmonton,AB,Canada,3.96
+157,18,2022-11-16,New York,NY,USA,5.94
+158,24,2022-11-19,Chicago,IL,USA,8.91
+159,33,2022-11-24,Yellowknife,NT,Canada,13.86
+160,47,2022-12-02,Rome,RM,Italy,0.99
+161,48,2022-12-15,Amsterdam,VV,Netherlands,1.98
+162,50,2022-12-15,Madrid,,Spain,1.98
+163,52,2022-12-16,London,,United Kingdom,3.96
+164,56,2022-12-17,Buenos Aires,,Argentina,5.94
+165,3,2022-12-20,Montréal,QC,Canada,8.91
+166,12,2022-12-25,Rio de Janeiro,RJ,Brazil,13.86
+167,26,2023-01-02,Fort Worth,TX,USA,0.99
+168,27,2023-01-15,Tucson,AZ,USA,1.98
+169,29,2023-01-15,Toronto,ON,Canada,1.98
+170,31,2023-01-16,Halifax,NS,Canada,3.96
+171,35,2023-01-17,Porto,,Portugal,5.94
+172,41,2023-01-20,Lyon,,France,8.91
+173,50,2023-01-25,Madrid,,Spain,13.86
+174,5,2023-02-02,Prague,,Czech Republic,0.99
+175,6,2023-02-15,Prague,,Czech Republic,1.98
+176,8,2023-02-15,Brussels,,Belgium,1.98
+177,10,2023-02-16,São Paulo,SP,Brazil,3.96
+178,14,2023-02-17,Edmonton,AB,Canada,5.94
+179,20,2023-02-20,Mountain View,CA,USA,8.91
+180,29,2023-02-25,Toronto,ON,Canada,13.86
+181,43,2023-03-05,Dijon,,France,0.99
+182,44,2023-03-18,Helsinki,,Finland,1.98
+183,46,2023-03-18,Dublin,Dublin,Ireland,1.98
+184,48,2023-03-19,Amsterdam,VV,Netherlands,3.96
+185,52,2023-03-20,London,,United Kingdom,5.94
+186,58,2023-03-23,Delhi,,India,8.91
+187,8,2023-03-28,Brussels,,Belgium,13.86
+188,22,2023-04-05,Orlando,FL,USA,0.99
+189,23,2023-04-18,Boston,MA,USA,1.98
+190,25,2023-04-18,Madison,WI,USA,1.98
+191,27,2023-04-19,Tucson,AZ,USA,3.96
+192,31,2023-04-20,Halifax,NS,Canada,5.94
+193,37,2023-04-23,Frankfurt,,Germany,14.91
+194,46,2023-04-28,Dublin,Dublin,Ireland,21.86
+195,1,2023-05-06,São José dos Campos,SP,Brazil,0.99
+196,2,2023-05-19,Stuttgart,,Germany,1.98
+197,4,2023-05-19,Oslo,,Norway,1.98
+198,6,2023-05-20,Prague,,Czech Republic,3.96
+199,10,2023-05-21,São Paulo,SP,Brazil,5.94
+200,16,2023-05-24,Mountain View,CA,USA,8.91
+201,25,2023-05-29,Madison,WI,USA,18.86
+202,39,2023-06-06,Paris,,France,1.99
+203,40,2023-06-19,Paris,,France,2.98
+204,42,2023-06-19,Bordeaux,,France,3.98
+205,44,2023-06-20,Helsinki,,Finland,7.96
+206,48,2023-06-21,Amsterdam,VV,Netherlands,8.94
+207,54,2023-06-24,Edinburgh ,,United Kingdom,8.91
+208,4,2023-06-29,Oslo,,Norway,15.86
+209,18,2023-07-07,New York,NY,USA,0.99
+210,19,2023-07-20,Cupertino,CA,USA,1.98
+211,21,2023-07-20,Reno,NV,USA,1.98
+212,23,2023-07-21,Boston,MA,USA,3.96
+213,27,2023-07-22,Tucson,AZ,USA,5.94
+214,33,2023-07-25,Yellowknife,NT,Canada,8.91
+215,42,2023-07-30,Bordeaux,,France,13.86
+216,56,2023-08-07,Buenos Aires,,Argentina,0.99
+217,57,2023-08-20,Santiago,,Chile,1.98
+218,59,2023-08-20,Bangalore,,India,1.98
+219,2,2023-08-21,Stuttgart,,Germany,3.96
+220,6,2023-08-22,Prague,,Czech Republic,5.94
+221,12,2023-08-25,Rio de Janeiro,RJ,Brazil,8.91
+222,21,2023-08-30,Reno,NV,USA,13.86
+223,35,2023-09-07,Porto,,Portugal,0.99
+224,36,2023-09-20,Berlin,,Germany,1.98
+225,38,2023-09-20,Berlin,,Germany,1.98
+226,40,2023-09-21,Paris,,France,3.96
+227,44,2023-09-22,Helsinki,,Finland,5.94
+228,50,2023-09-25,Madrid,,Spain,8.91
+229,59,2023-09-30,Bangalore,,India,13.86
+230,14,2023-10-08,Edmonton,AB,Canada,0.99
+231,15,2023-10-21,Vancouver,BC,Canada,1.98
+232,17,2023-10-21,Redmond,WA,USA,1.98
+233,19,2023-10-22,Cupertino,CA,USA,3.96
+234,23,2023-10-23,Boston,MA,USA,5.94
+235,29,2023-10-26,Toronto,ON,Canada,8.91
+236,38,2023-10-31,Berlin,,Germany,13.86
+237,52,2023-11-08,London,,United Kingdom,0.99
+238,53,2023-11-21,London,,United Kingdom,1.98
+239,55,2023-11-21,Sidney,NSW,Australia,1.98
+240,57,2023-11-22,Santiago,,Chile,3.96
+241,2,2023-11-23,Stuttgart,,Germany,5.94
+242,8,2023-11-26,Brussels,,Belgium,8.91
+243,17,2023-12-01,Redmond,WA,USA,13.86
+244,31,2023-12-09,Halifax,NS,Canada,0.99
+245,32,2023-12-22,Winnipeg,MB,Canada,1.98
+246,34,2023-12-22,Lisbon,,Portugal,1.98
+247,36,2023-12-23,Berlin,,Germany,3.96
+248,40,2023-12-24,Paris,,France,5.94
+249,46,2023-12-27,Dublin,Dublin,Ireland,8.91
+250,55,2024-01-01,Sidney,NSW,Australia,13.86
+251,10,2024-01-09,São Paulo,SP,Brazil,0.99
+252,11,2024-01-22,São Paulo,SP,Brazil,1.98
+253,13,2024-01-22,Brasília,DF,Brazil,1.98
+254,15,2024-01-23,Vancouver,BC,Canada,3.96
+255,19,2024-01-24,Cupertino,CA,USA,5.94
+256,25,2024-01-27,Madison,WI,USA,8.91
+257,34,2024-02-01,Lisbon,,Portugal,13.86
+258,48,2024-02-09,Amsterdam,VV,Netherlands,0.99
+259,49,2024-02-22,Warsaw,,Poland,1.98
+260,51,2024-02-22,Stockholm,,Sweden,1.98
+261,53,2024-02-23,London,,United Kingdom,3.96
+262,57,2024-02-24,Santiago,,Chile,5.94
+263,4,2024-02-27,Oslo,,Norway,8.91
+264,13,2024-03-03,Brasília,DF,Brazil,13.86
+265,27,2024-03-11,Tucson,AZ,USA,0.99
+266,28,2024-03-24,Salt Lake City,UT,USA,1.98
+267,30,2024-03-24,Ottawa,ON,Canada,1.98
+268,32,2024-03-25,Winnipeg,MB,Canada,3.96
+269,36,2024-03-26,Berlin,,Germany,5.94
+270,42,2024-03-29,Bordeaux,,France,8.91
+271,51,2024-04-03,Stockholm,,Sweden,13.86
+272,6,2024-04-11,Prague,,Czech Republic,0.99
+273,7,2024-04-24,Vienne,,Austria,1.98
+274,9,2024-04-24,Copenhagen,,Denmark,1.98
+275,11,2024-04-25,São Paulo,SP,Brazil,3.96
+276,15,2024-04-26,Vancouver,BC,Canada,5.94
+277,21,2024-04-29,Reno,NV,USA,8.91
+278,30,2024-05-04,Ottawa,ON,Canada,13.86
+279,44,2024-05-12,Helsinki,,Finland,0.99
+280,45,2024-05-25,Budapest,,Hungary,1.98
+281,47,2024-05-25,Rome,RM,Italy,1.98
+282,49,2024-05-26,Warsaw,,Poland,3.96
+283,53,2024-05-27,London,,United Kingdom,5.94
+284,59,2024-05-30,Bangalore,,India,8.91
+285,9,2024-06-04,Copenhagen,,Denmark,13.86
+286,23,2024-06-12,Boston,MA,USA,0.99
+287,24,2024-06-25,Chicago,IL,USA,1.98
+288,26,2024-06-25,Fort Worth,TX,USA,1.98
+289,28,2024-06-26,Salt Lake City,UT,USA,3.96
+290,32,2024-06-27,Winnipeg,MB,Canada,5.94
+291,38,2024-06-30,Berlin,,Germany,8.91
+292,47,2024-07-05,Rome,RM,Italy,13.86
+293,2,2024-07-13,Stuttgart,,Germany,0.99
+294,3,2024-07-26,Montréal,QC,Canada,1.98
+295,5,2024-07-26,Prague,,Czech Republic,1.98
+296,7,2024-07-27,Vienne,,Austria,3.96
+297,11,2024-07-28,São Paulo,SP,Brazil,5.94
+298,17,2024-07-31,Redmond,WA,USA,10.91
+299,26,2024-08-05,Fort Worth,TX,USA,23.86
+300,40,2024-08-13,Paris,,France,0.99
+301,41,2024-08-26,Lyon,,France,1.98
+302,43,2024-08-26,Dijon,,France,1.98
+303,45,2024-08-27,Budapest,,Hungary,3.96
+304,49,2024-08-28,Warsaw,,Poland,5.94
+305,55,2024-08-31,Sidney,NSW,Australia,8.91
+306,5,2024-09-05,Prague,,Czech Republic,16.86
+307,19,2024-09-13,Cupertino,CA,USA,1.99
+308,20,2024-09-26,Mountain View,CA,USA,3.98
+309,22,2024-09-26,Orlando,FL,USA,3.98
+310,24,2024-09-27,Chicago,IL,USA,7.96
+311,28,2024-09-28,Salt Lake City,UT,USA,11.94
+312,34,2024-10-01,Lisbon,,Portugal,10.91
+313,43,2024-10-06,Dijon,,France,16.86
+314,57,2024-10-14,Santiago,,Chile,0.99
+315,58,2024-10-27,Delhi,,India,1.98
+316,1,2024-10-27,São José dos Campos,SP,Brazil,1.98
+317,3,2024-10-28,Montréal,QC,Canada,3.96
+318,7,2024-10-29,Vienne,,Austria,5.94
+319,13,2024-11-01,Brasília,DF,Brazil,8.91
+320,22,2024-11-06,Orlando,FL,USA,13.86
+321,36,2024-11-14,Berlin,,Germany,0.99
+322,37,2024-11-27,Frankfurt,,Germany,1.98
+323,39,2024-11-27,Paris,,France,1.98
+324,41,2024-11-28,Lyon,,France,3.96
+325,45,2024-11-29,Budapest,,Hungary,5.94
+326,51,2024-12-02,Stockholm,,Sweden,8.91
+327,1,2024-12-07,São José dos Campos,SP,Brazil,13.86
+328,15,2024-12-15,Vancouver,BC,Canada,0.99
+329,16,2024-12-28,Mountain View,CA,USA,1.98
+330,18,2024-12-28,New York,NY,USA,1.98
+331,20,2024-12-29,Mountain View,CA,USA,3.96
+332,24,2024-12-30,Chicago,IL,USA,5.94
+333,30,2025-01-02,Ottawa,ON,Canada,8.91
+334,39,2025-01-07,Paris,,France,13.86
+335,53,2025-01-15,London,,United Kingdom,0.99
+336,54,2025-01-28,Edinburgh ,,United Kingdom,1.98
+337,56,2025-01-28,Buenos Aires,,Argentina,1.98
+338,58,2025-01-29,Delhi,,India,3.96
+339,3,2025-01-30,Montréal,QC,Canada,5.94
+340,9,2025-02-02,Copenhagen,,Denmark,8.91
+341,18,2025-02-07,New York,NY,USA,13.86
+342,32,2025-02-15,Winnipeg,MB,Canada,0.99
+343,33,2025-02-28,Yellowknife,NT,Canada,1.98
+344,35,2025-02-28,Porto,,Portugal,1.98
+345,37,2025-03-01,Frankfurt,,Germany,3.96
+346,41,2025-03-02,Lyon,,France,5.94
+347,47,2025-03-05,Rome,RM,Italy,8.91
+348,56,2025-03-10,Buenos Aires,,Argentina,13.86
+349,11,2025-03-18,São Paulo,SP,Brazil,0.99
+350,12,2025-03-31,Rio de Janeiro,RJ,Brazil,1.98
+351,14,2025-03-31,Edmonton,AB,Canada,1.98
+352,16,2025-04-01,Mountain View,CA,USA,3.96
+353,20,2025-04-02,Mountain View,CA,USA,5.94
+354,26,2025-04-05,Fort Worth,TX,USA,8.91
+355,35,2025-04-10,Porto,,Portugal,13.86
+356,49,2025-04-18,Warsaw,,Poland,0.99
+357,50,2025-05-01,Madrid,,Spain,1.98
+358,52,2025-05-01,London,,United Kingdom,1.98
+359,54,2025-05-02,Edinburgh ,,United Kingdom,3.96
+360,58,2025-05-03,Delhi,,India,5.94
+361,5,2025-05-06,Prague,,Czech Republic,8.91
+362,14,2025-05-11,Edmonton,AB,Canada,13.86
+363,28,2025-05-19,Salt Lake City,UT,USA,0.99
+364,29,2025-06-01,Toronto,ON,Canada,1.98
+365,31,2025-06-01,Halifax,NS,Canada,1.98
+366,33,2025-06-02,Yellowknife,NT,Canada,3.96
+367,37,2025-06-03,Frankfurt,,Germany,5.94
+368,43,2025-06-06,Dijon,,France,8.91
+369,52,2025-06-11,London,,United Kingdom,13.86
+370,7,2025-06-19,Vienne,,Austria,0.99
+371,8,2025-07-02,Brussels,,Belgium,1.98
+372,10,2025-07-02,São Paulo,SP,Brazil,1.98
+373,12,2025-07-03,Rio de Janeiro,RJ,Brazil,3.96
+374,16,2025-07-04,Mountain View,CA,USA,5.94
+375,22,2025-07-07,Orlando,FL,USA,8.91
+376,31,2025-07-12,Halifax,NS,Canada,13.86
+377,45,2025-07-20,Budapest,,Hungary,0.99
+378,46,2025-08-02,Dublin,Dublin,Ireland,1.98
+379,48,2025-08-02,Amsterdam,VV,Netherlands,1.98
+380,50,2025-08-03,Madrid,,Spain,3.96
+381,54,2025-08-04,Edinburgh ,,United Kingdom,5.94
+382,1,2025-08-07,São José dos Campos,SP,Brazil,8.91
+383,10,2025-08-12,São Paulo,SP,Brazil,13.86
+384,24,2025-08-20,Chicago,IL,USA,0.99
+385,25,2025-09-02,Madison,WI,USA,1.98
+386,27,2025-09-02,Tucson,AZ,USA,1.98
+387,29,2025-09-03,Toronto,ON,Canada,3.96
+388,33,2025-09-04,Yellowknife,NT,Canada,5.94
+389,39,2025-09-07,Paris,,France,8.91
+390,48,2025-09-12,Amsterdam,VV,Netherlands,13.86
+391,3,2025-09-20,Montréal,QC,Canada,0.99
+392,4,2025-10-03,Oslo,,Norway,1.98
+393,6,2025-10-03,Prague,,Czech Republic,1.98
+394,8,2025-10-04,Brussels,,Belgium,3.96
+395,12,2025-10-05,Rio de Janeiro,RJ,Brazil,5.94
+396,18,2025-10-08,New York,NY,USA,8.91
+397,27,2025-10-13,Tucson,AZ,USA,13.86
+398,41,2025-10-21,Lyon,,France,0.99
+399,42,2025-11-03,Bordeaux,,France,1.98
+400,44,2025-11-03,Helsinki,,Finland,1.98
+401,46,2025-11-04,Dublin,Dublin,Ireland,3.96
+402,50,2025-11-05,Madrid,,Spain,5.94
+403,56,2025-11-08,Buenos Aires,,Argentina,8.91
+404,6,2025-11-13,Prague,,Czech Republic,25.86
+405,20,2025-11-21,Mountain View,CA,USA,0.99
+406,21,2025-12-04,Reno,NV,USA,1.98
+407,23,2025-12-04,Boston,MA,USA,1.98
+408,25,2025-12-05,Madison,WI,USA,3.96
+409,29,2025-12-06,Toronto,ON,Canada,5.94
+410,35,2025-12-09,Porto,,Portugal,8.91
+411,44,2025-12-14,Helsinki,,Finland,13.86
+412,58,2025-12-22,Delhi,,India,1.99

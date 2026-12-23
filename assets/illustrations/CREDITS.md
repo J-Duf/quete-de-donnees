@@ -129,3 +129,10 @@
 | paintbrush | 487fb6099c531af05ec7e427802cae38bdfafde82939c3df13d56815318be98b |
 | scissors | a8c12b71bed26d7ef496005f4144906b5acb5daab9ed6e5b74748ab8cd4ddaad |
 | anchor | 0c7cffa4c98ec4ba1d9c1d140554416b11a945457d3aeba1abf4c56a0a535b2f |
+
+## Police des titres (23/12/2026, avec l'accord de Jean)
+- **Source Serif 4**, graisse 700 (droit et italique), sous-ensemble latin (accents français compris). Auteur : Adobe (Frank Grießhammer). **Licence : SIL Open Font License 1.1** (texte : `assets/polices/OFL-source-serif-4.txt`, réemploi et hébergement libres).
+- Source : paquet npm `@fontsource/source-serif-4` 5.3.2, fichiers `source-serif-4-latin-700-normal.woff2` et `…-italic.woff2` récupérés depuis https://cdn.jsdelivr.net/npm/@fontsource/source-serif-4@5.3.2/files/ (un seul téléchargement, le 23/12/2026) ; vérifiés : signature `wOF2`.
+- `source-serif-4-700.woff2` : 21 716 octets, SHA-256 `7691c51bc286a9014db0048277d2c3f2ad0a90b533dc8adfb16cb22a95390d39`.
+- `source-serif-4-700-italic.woff2` : 21 484 octets, SHA-256 `700a80f147fe1cf69dac97c3fe0245efbbff8b46fc41d2d46d6ef0b0a4ab22d8`.
+- Chargée depuis le site lui-même (`@font-face` dans `assets/style.css`), jamais depuis un serveur tiers ; si elle manque, le navigateur prend le serif système.
