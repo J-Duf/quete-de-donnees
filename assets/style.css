@@ -566,3 +566,23 @@ main a[target=_blank]:not(.video-lien)::after{content:" \2197"/"";font-size:.8em
 .fiche.pk-r{--c-bande:var(--c-r)}.fiche.pk-sql{--c-bande:var(--c-sql)}.fiche.pk-python{--c-bande:var(--c-python)}
 .fiche.pk-complet{--c-bande:linear-gradient(to right,var(--c-r) 0 33%,var(--c-sql) 33% 66%,var(--c-python) 66%)}
 .fiche.pk{padding-top:calc(1rem + 7px)}
+/* Entraînement : regrouper et filtrer (24/12, #22) */
+.js-seul{display:none}html.js .js-seul{display:flex}
+.regroupe{flex-wrap:wrap;gap:8px;align-items:center;margin:.4rem 0 1rem}.regroupe-t{font-weight:700;margin-left:auto}.regroupe .meta{flex:1 1 220px}
+section[data-groupe]>h2 .meta{font-weight:600;font-size:.85rem}
+/* Animations des thèmes rares (24/12, #17) : étoiles et étoiles filantes (Galaxie), rubans (Aurore), bulles irisées (Arc-en-ciel, Holographique), étincelles (Or liquide, Cuivre irisé) */
+.am-etoile{position:absolute;width:calc(var(--e,2px) + 1px);height:calc(var(--e,2px) + 1px);border-radius:50%;background:var(--accent-vif,#7c3aed);box-shadow:0 0 7px var(--accent-vif,#7c3aed);animation:am-scintille var(--t,3s) ease-in-out infinite}
+@keyframes am-scintille{0%,100%{opacity:.15;transform:scale(.7)}50%{opacity:.95;transform:scale(1.4)}}
+.am-filante{position:absolute;width:150px;height:2px;border-radius:2px;background:linear-gradient(90deg,transparent,var(--accent-vif,#7c3aed));opacity:0;animation:am-file 9s ease-in infinite}.am-filante.deux{animation-delay:-4.5s;animation-duration:12s}
+@keyframes am-file{0%{opacity:0;transform:translate(0,0) rotate(-30deg)}5%{opacity:.9}16%,100%{opacity:0;transform:translate(-440px,250px) rotate(-30deg)}}
+.am-ruban{position:absolute;left:-10%;width:120%;height:34vh;top:-8vh;filter:blur(38px);opacity:.3;background:linear-gradient(90deg,transparent,#34d399,#a78bfa,#22d3ee,transparent);animation:am-onde 14s ease-in-out infinite alternate}
+.am-ruban.r2{top:4vh;opacity:.22;animation-duration:19s;animation-delay:-6s;background:linear-gradient(90deg,transparent,#22d3ee,#34d399,transparent)}
+.am-ruban.r3{top:14vh;opacity:.18;animation-duration:23s;animation-delay:-11s;background:linear-gradient(90deg,transparent,#a78bfa,#f0abfc,transparent)}
+@keyframes am-onde{from{transform:translateX(-6%) skewY(-3deg)}to{transform:translateX(6%) skewY(3deg)}}
+.am-bulle-arc{position:absolute;bottom:-70px;width:var(--d,40px);height:var(--d,40px);border-radius:50%;opacity:.5;background:radial-gradient(circle at 30% 30%,rgba(255,255,255,.7),transparent 58%),conic-gradient(#ff4d6d66,#ffe14d66,#4ade8066,#38bdf866,#8b5cf666,#ff4d6d66);animation:am-monte var(--t,16s) linear infinite}
+.am-bulle-arc.holo{background:radial-gradient(circle at 30% 30%,rgba(255,255,255,.75),transparent 58%),conic-gradient(#8ec5ff77,#f9a8ff77,#fff3a877,#a8ffd977,#8ec5ff77)}
+@keyframes am-monte{from{transform:translate(0,0)}50%{transform:translate(18px,-55vh)}to{transform:translate(-12px,-118vh)}}
+@media (prefers-reduced-motion:reduce){.am-etoile,.am-filante,.am-ruban,.am-bulle-arc{animation:none}.am-filante{display:none}}
+/* Leçons : cartes regroupées par module ou par famille (24/12, #21) */
+.cartes-groupees section[data-groupe]{margin:1.2rem 0}.cartes-groupees h2{font-size:1.2rem;margin:.2rem 0 .6rem}.cartes-groupees h2 .meta{font-weight:600;font-size:.85rem}
+.outil-fam .js-seul{flex-wrap:wrap}
