@@ -13,7 +13,7 @@
     const L = window.QDD_LIB, uid = 'sx' + (++n), st = { i: 0, v: S.variantes ? S.variantes.options[0].id : null, lecture: null };
     const vue = figure.querySelector('.schema-vue'), actions = figure.querySelector('.schema-actions');
     const fig = el('div', { class: 'fig', tabindex: '0', role: 'group', 'aria-roledescription': 'schéma interactif', 'aria-label': `${S.id} — ${S.titre}. Flèches gauche et droite : changer d'étape.` });
-    const pre = S.sql ? el('pre', { class: 'console', tabindex: '0', 'aria-label': (S.piste === 'R' ? 'Code R' : 'Requête SQL') + ' de ce schéma' }) : null;
+    const pre = S.sql ? el('pre', { class: 'console', tabindex: '0', 'aria-label': (S.piste === 'R' ? 'Code R' : S.piste === 'Python' ? 'Code Python' : 'Requête SQL') + ' de ce schéma' }) : null;
     const cap = el('div', { class: 'cap', 'aria-live': 'polite' }), dots = el('div', { class: 'dots', role: 'group', 'aria-label': 'Aller à une étape' });
     const bPrec = el('button', { type: 'button', class: 'chip', onclick: () => aller(-1) }, '◀ Précédente'), bSuiv = el('button', { type: 'button', class: 'chip primaire', onclick: () => aller(1) }, 'Suivante ▶'), bLect = el('button', { type: 'button', class: 'chip', 'aria-pressed': 'false', onclick: () => lecture() }, '▶ Lecture');
     const variantes = S.variantes ? el('div', { class: 'variantes', role: 'radiogroup', 'aria-label': S.variantes.titre }, el('span', { class: 'axe-l', text: S.variantes.titre + ' :' }), S.variantes.options.map((o, k) => el('button', { type: 'button', class: 'chip', role: 'radio', 'aria-checked': k === 0 ? 'true' : 'false', 'data-v': o.id, text: o.label, onclick: () => { st.v = o.id; st.i = Math.min(st.i, etapes().length - 1); rendre(); } }))) : null;
