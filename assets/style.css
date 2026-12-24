@@ -531,3 +531,38 @@ pre.trace-sortie{margin:.6rem 0 0;padding:.5rem .7rem;background:var(--code-bg,#
 .trace-cmd button:disabled{opacity:.45;cursor:default}
 details.trace-texte{margin-top:.6rem}details.trace-texte ol{padding-left:1.4rem}
 ol.trace-lignes li code{background:none;color:inherit;padding:0;border:0;border-radius:0;font:inherit;white-space:pre}
+/* Bandeau repliable (24/12, #1) */
+.plier-bandeau{display:inline-flex;align-items:center;gap:.3em;height:28px;padding:0 9px 0 6px;border-radius:999px;border:2px solid rgba(255,255,255,.25);background:none;color:var(--code-fg);font:700 .78rem var(--sans,inherit);cursor:pointer}
+.plier-bandeau:hover{background:rgba(255,255,255,.12)}.plier-bandeau .ico{width:1em;height:1em;transition:transform .2s}
+.plier-bandeau .t-deplier{display:none}
+html.bandeau-plie .plier-bandeau .ico{transform:rotate(180deg)}html.bandeau-plie .plier-bandeau .t-deplier{display:inline}
+html.bandeau-plie header.site{position:static}
+html.bandeau-plie header.site nav.pistes,html.bandeau-plie header.site .stats,html.bandeau-plie header.site .rech-entete,html.bandeau-plie header.site .in.sous{display:none}
+html.bandeau-plie header.site .in{padding-top:4px;padding-bottom:4px;min-height:0}
+html.bandeau-plie{scroll-padding-top:12px}
+@media (prefers-reduced-motion:reduce){.plier-bandeau .ico{transition:none}}
+@media (pointer:coarse){.plier-bandeau{height:40px}}
+@media print{.plier-bandeau{display:none}}
+/* Pastilles des ambiances sombres (24/12, #16) : le dégradé de fond du thème commence par le fond quasi noir → la pastille paraissait noire. On montre la couleur d'accent + un coin de fond. */
+.pastille-c.t-librairie{background:linear-gradient(135deg,#e8a93a 0 58%,#1d1a2e 58%)!important;background-size:100% 100%!important;animation:none!important}
+.pastille-c.t-bougies{background:linear-gradient(135deg,#ff9a3c 0 58%,#1a1411 58%)!important;background-size:100% 100%!important;animation:none!important}
+.pastille-c.t-sorcellerie{background:linear-gradient(135deg,#cdb8f0 0 58%,#2b1f4a 58%)!important;background-size:100% 100%!important;animation:none!important}
+/* Niveau de déblocage dans le coin de chaque choix, même débloqué (24/12, #14) */
+.choix-pf{position:relative;padding-top:19px}details.perso .choix-pf{padding-top:19px}
+.choix-pf .coin-niv{position:absolute;top:3px;left:0;right:0;text-align:center;font:700 .64rem/1 var(--mono,monospace);font-style:normal;color:var(--muted);letter-spacing:.01em;white-space:nowrap}
+.choix-pf:not(.verrou) .coin-niv{opacity:.85}
+/* Liens externes : ouverts dans un nouvel onglet (24/12, #11) — petite flèche décorative, sans bruit pour les lecteurs d'écran */
+main a[target=_blank]:not(.video-lien)::after{content:" \2197"/"";font-size:.8em;text-decoration:none;display:inline-block}
+/* Couleur par piste sur les jeux de données et les packs (24/12, #12) : R bleu, SQL orange, Python vert — les mêmes que les cartes de piste */
+:root{--c-r:#2457d6;--c-sql:#c4502b;--c-python:#12805f}
+.pp{display:inline-block;padding:1px 9px;border-radius:999px;color:#fff;font:700 .78rem/1.5 var(--sans,inherit);vertical-align:baseline}
+.pp-r{background:var(--c-r)}.pp-sql{background:var(--c-sql)}.pp-python{background:var(--c-python)}
+.fiche.jeu,.fiche.pk{position:relative;overflow:hidden}
+.fiche.jeu::before{content:"";position:absolute;left:0;top:0;bottom:0;width:7px;background:var(--c-bande,var(--line))}
+.fiche.jeu-r{--c-bande:var(--c-r)}.fiche.jeu-sql{--c-bande:var(--c-sql)}.fiche.jeu-python{--c-bande:var(--c-python)}
+.fiche.jeu-multi{--c-bande:linear-gradient(to bottom,var(--c-r) 0 33%,var(--c-sql) 33% 66%,var(--c-python) 66%)}
+.fiche.jeu{padding-left:calc(1rem + 7px)}
+.fiche.pk::before{content:"";position:absolute;left:0;right:0;top:0;height:7px;background:var(--c-bande,var(--line))}
+.fiche.pk-r{--c-bande:var(--c-r)}.fiche.pk-sql{--c-bande:var(--c-sql)}.fiche.pk-python{--c-bande:var(--c-python)}
+.fiche.pk-complet{--c-bande:linear-gradient(to right,var(--c-r) 0 33%,var(--c-sql) 33% 66%,var(--c-python) 66%)}
+.fiche.pk{padding-top:calc(1rem + 7px)}
