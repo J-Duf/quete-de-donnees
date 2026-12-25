@@ -604,3 +604,89 @@ section[data-groupe]>h2 .meta{font-weight:600;font-size:.85rem}
 .arbre-liste{margin:12px 0 22px}.arbre-liste ul{padding-left:1.1rem}.arbre-liste li{margin:3px 0}.arbre-liste summary{cursor:pointer;font-weight:700}
 .arbre-svg{margin:18px 0}.arbre-svg figcaption{margin-bottom:6px}.defile{overflow:auto;border:1px solid var(--line);border-radius:var(--r2,14px);background:#fff}.defile.haut{max-height:78vh}.defile img{display:block;max-width:none;height:auto}.arbre-svg figcaption{text-align:left}.fiche-ref{white-space:nowrap}
 @media (max-width:700px){.hyp{padding-left:44px}.stats-onglets a{padding:6px 12px;font-size:.9rem}.arbre-stats{padding:14px 14px}}
+
+/* ===== 25/12 soir — retours de Jean : Statistiques (A, C) ===== */
+.sans-marge{margin-top:.2em}
+.stats-rech{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin:16px 0 8px}.stats-rech label{font-weight:700;display:inline-flex;align-items:center;gap:6px}.stats-rech input[type=search]{flex:1 1 20rem;min-width:0;font:inherit;padding:10px 14px;border:2px solid var(--line);border-radius:var(--r3);background:var(--panel);color:var(--ink)}.stats-rech input[type=search]:focus{border-color:var(--accent)}
+.stats-repli{margin:6px 0 10px;display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center}
+details.stats-obj{background:var(--panel);border:1px solid var(--line);border-radius:var(--r2);margin:8px 0;padding:0 16px;box-shadow:var(--ombre)}details.stats-obj[open]{border-color:var(--accent)}
+details.stats-obj>summary{cursor:pointer;padding:12px 0;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;list-style:none}details.stats-obj>summary::-webkit-details-marker{display:none}details.stats-obj>summary::before{content:"▸";color:var(--accent);font-weight:800;transition:transform .15s}details.stats-obj[open]>summary::before{transform:rotate(90deg)}
+.stats-obj-t{font-weight:800;font-size:1.08rem}details.stats-obj>p{margin:0 0 6px}
+.stats-fiches{list-style:none;padding:0;margin:4px 0 14px}.stats-fiches li{margin:5px 0}.stats-fiches li::before{content:"•";color:var(--accent);margin-right:8px}
+.stats-resultats-liste li.partiel{opacity:.85}.stats-o{font-size:.88rem}
+.stats-lettres{display:flex;flex-wrap:wrap;gap:4px 6px;margin:0 0 8px}.stats-lettres a{display:inline-block;min-width:2rem;text-align:center;padding:3px 8px;border:1px solid var(--line);border-radius:var(--r3);background:var(--panel);text-decoration:none;font-weight:700}.stats-lettres a:hover{border-color:var(--accent)}
+.stats-index{columns:19rem 3;column-gap:28px}.stats-lettre{break-inside:avoid;margin-bottom:6px}.stats-lettre h3{margin:.8em 0 .2em;color:var(--accent)}
+/* arbre « choisir le bon test » : deux onglets (pas à pas / en entier), arbre du haut vers le bas, une branche à la fois */
+.arbre-stats{padding:12px 18px 16px}
+.at-onglets{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px;border-bottom:1px solid var(--line);padding-bottom:10px}.at-onglets button{font:inherit;font-weight:700;display:inline-flex;align-items:center;gap:6px;padding:7px 14px;border:2px solid var(--line);border-radius:var(--r3);background:transparent;color:var(--ink);cursor:pointer;min-height:38px}.at-onglets button[aria-selected=true]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.at-barre{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;margin:0 0 6px}.at-barre label{font-weight:700}.at-barre select{font:inherit;padding:7px 10px;border:2px solid var(--line);border-radius:var(--r3);background:var(--panel);color:var(--ink);max-width:100%}.at-barre .chip[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.at-aide{margin:2px 0 10px}
+.at{line-height:1.35;font-size:.98rem}.at-haut{margin:0 0 4px;padding:10px 14px;background:var(--accent-soft);border:2px solid var(--accent);border-radius:var(--r3);font-weight:800;font-size:1.05em;display:inline-block;max-width:100%}
+.at ul{list-style:none;margin:0;padding:0 0 0 1.15rem;border-left:2px solid var(--line);margin-left:.9rem}.at>ul{margin-left:1.2rem;padding-top:4px}
+.at li{position:relative;margin:.3rem 0;padding-left:.95rem}.at li::before{content:"";position:absolute;left:0;top:.95em;width:.8rem;border-top:2px solid var(--line)}
+.at summary{cursor:pointer;display:block;list-style:none}.at summary::-webkit-details-marker{display:none}.at summary::before{content:"▸";display:inline-block;width:1em;color:var(--accent);font-weight:800;transition:transform .15s}.at details[open]>summary::before{transform:rotate(90deg)}
+.at-lab{display:inline-block;background:var(--accent-soft);color:var(--ink);border:1px solid color-mix(in srgb,var(--accent) 35%,var(--line));border-radius:var(--r3);padding:1px 9px;font-weight:700}.at-fl{margin:0 .4em;color:var(--muted)}
+.at-qt{font-weight:600}.at-qt a{font-weight:700}.at-f .at-test{font-weight:800}a.at-test::after{content:" ›";font-weight:400}
+.at-q>details:not([open])>summary .at-qt{color:var(--muted)}
+.at.at-ajuste>ul{column-count:var(--at-col,1);column-gap:1.4rem;border-left:0;margin-left:0;padding-left:0}.at.at-ajuste>ul>li{break-inside:avoid}.at.at-ajuste{line-height:1.25}
+.arbre-schemas,.arbre-liste{margin:12px 0}.arbre-schemas summary,.arbre-liste summary{cursor:pointer;font-weight:700}.arbre-schemas ul{padding-left:1.2rem}
+@media (max-width:700px){.at-barre select{flex:1 1 100%}.at ul{padding-left:.7rem;margin-left:.5rem}.at li{padding-left:.7rem}.at li::before{width:.5rem}.stats-index{columns:1}}
+
+/* ===== 25/12 soir — D : barre du haut personnalisable ; H : taille du texte et largeur ; F : dépliants ; E : bandeau ===== */
+html.cache-r [data-cours="r"],html.cache-sql [data-cours="sql"],html.cache-python [data-cours="python"],html.cache-statistiques [data-cours="statistiques"]{display:none!important}
+html.cache-r [data-chips="piste"] [data-chip="r"],html.cache-sql [data-chips="piste"] [data-chip="sql"],html.cache-python [data-chips="piste"] [data-chip="python"]{display:none}
+nav.pistes .nav-sep{align-self:stretch;width:1px;background:rgba(255,255,255,.28);margin:3px 6px}
+.aff-ouvrir{display:inline-flex;align-items:center;gap:.35em;height:28px;padding:0 10px 0 8px;border-radius:999px;border:2px solid rgba(255,255,255,.25);background:none;color:var(--code-fg);font:700 .78rem var(--sans,inherit);cursor:pointer}.aff-ouvrir:hover{background:rgba(255,255,255,.12)}.aff-ouvrir .ico{width:1.05em;height:1.05em}
+@media (pointer:coarse){.aff-ouvrir{height:40px}}@media print{.aff-ouvrir,.aff-remettre{display:none}}
+.aff-remettre{font:700 .8rem var(--sans,inherit);padding:3px 11px;border-radius:999px;border:2px dashed var(--sun);background:none;color:var(--sun);cursor:pointer;min-height:30px}.aff-remettre:hover{background:rgba(255,200,61,.15)}
+.lien-bouton{background:none;border:0;padding:0;font:inherit;color:var(--accent);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+dialog.dlg-affichage{border:2px solid var(--accent);border-radius:var(--r);padding:20px 24px;background:var(--panel);color:var(--ink);max-width:min(34rem,94vw);box-shadow:0 20px 60px rgba(0,0,0,.4)}dialog.dlg-affichage::backdrop{background:rgba(8,16,29,.55)}
+dialog.dlg-affichage h2{margin:0 0 .5em;font-size:1.3rem}dialog.dlg-affichage fieldset{border:1px solid var(--line);border-radius:var(--r2);margin:0 0 12px;padding:8px 14px 10px}dialog.dlg-affichage legend{font-weight:800;padding:0 6px}
+.aff-cours,.aff-larg{display:flex;flex-wrap:wrap;gap:6px 18px}.aff-cours .case,.aff-larg .case{display:inline-flex;align-items:center;gap:6px}#aff-taille{width:100%}.aff-rapide{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0}.aff-rapide .chip[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}.aff-actions{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 0}
+:root{--largeur:1180px}html.largeur-etroite{--largeur:880px}html.largeur-pleine{--largeur:none}
+header.site .in,main,footer.site .in{max-width:var(--largeur)}
+/* F : dépliants (Leçons, Entraînement) */
+details.groupe-depl{margin:10px 0;border:1px solid var(--line);border-radius:var(--r2);background:var(--panel);padding:0 14px}details.groupe-depl[open]{border-color:color-mix(in srgb,var(--accent) 45%,var(--line))}details.groupe-depl[hidden]{display:none}
+details.groupe-depl>summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:8px;padding:6px 0}details.groupe-depl>summary::-webkit-details-marker{display:none}details.groupe-depl>summary::before{content:"▸";color:var(--accent);font-weight:800;transition:transform .15s}details.groupe-depl[open]>summary::before{transform:rotate(90deg)}
+details.groupe-depl>summary h2{margin:0;font-size:1.15rem;line-height:1.3}.corps-depl{padding:2px 0 14px}.barre-depl{display:inline-flex;gap:6px;margin-left:8px}
+/* E : le bandeau « plié » (et le bandeau sur téléphone) était en position:static : ses pseudo-éléments (dégradé ::before, barre ::after du thème) se plaçaient alors par rapport à la PAGE entière, d'où un dégradé qui descend jusqu'en bas et une barre très basse. relative les garde accrochés au bandeau. */
+html.bandeau-plie header.site{position:relative;top:auto}
+@media(max-width:700px){html body header.site,body.apercu-admin header.site{position:relative;top:auto}}
+.nb-chip{display:inline-block;min-width:1.4em;margin-left:4px;padding:0 6px;border-radius:999px;background:color-mix(in srgb,var(--accent) 16%,var(--panel));font-size:.82em;font-weight:800;text-align:center}.chip[aria-pressed=true] .nb-chip{background:rgba(255,255,255,.25)}
+.nombres-parcours{margin:.2em 0 .5em;font-size:1.05rem}
+/* arbre en entier : indentation réduite (7 niveaux de profondeur), questions un peu plus petites, colonnes équilibrées même quand une branche est longue */
+.at ul{padding:0 0 0 .4rem;margin-left:.4rem}.at>ul{margin-left:.3rem;padding-left:0}
+.at li{padding-left:.65rem}.at li::before{width:.5rem}
+.at-qt{font-weight:500;font-size:.95em}.at-haut .at-qt{font-weight:800;font-size:1em}
+.at.at-ajuste>ul>li{break-inside:auto}.at.at-ajuste li.at-f,.at.at-ajuste summary{break-inside:avoid}.at.at-ajuste .at-q>details>summary{break-after:avoid}
+@media (max-width:700px){.at ul{padding-left:.3rem;margin-left:.3rem}.at li{padding-left:.55rem}.at li::before{width:.4rem}}
+.at-d{color:var(--muted);font-size:.92em}.at-haut .at-d{font-weight:500}
+.at.at-ajuste .at-d{display:none}.at.at-ajuste li{margin:.14rem 0}.at.at-ajuste{line-height:1.2}.at.at-ajuste .at-lab{padding:0 7px}
+.at ul.at-feuilles{display:flex;flex-wrap:wrap;gap:.1rem 1.1rem}.at ul.at-feuilles>li{margin:.15rem 0}.at ul.at-feuilles>li::before{display:none}.at ul.at-feuilles{border-left-style:dotted}
+/* E (suite) : dans les thèmes rares le bandeau avait « overflow:hidden » : la barre décorative du bas (sous le bandeau) était rognée ; elle reste visible, DANS le bandeau */
+html[data-rarete] header.site::after{bottom:0}
+/* la fenêtre « Affichage » garde un texte lisible même quand le texte du site est réduit à 70 % */
+dialog.dlg-affichage{font-size:max(15px,1rem)}dialog.dlg-affichage h2{font-size:1.3em}dialog.dlg-affichage .meta{font-size:.92em}
+/* H : texte agrandi (jusqu'à 150 %) sur un petit écran : un mot long passe à la ligne, un bouton ne dépasse pas, une grille accepte des colonnes plus étroites */
+main :is(h1,h2,h3,h4,p,li,dd,dt,a,label,summary,figcaption){overflow-wrap:break-word}
+.btn,.chip{max-width:100%}.btn{white-space:normal}
+@media (max-width:700px){.tuiles,.grille,.grille-stats,.packs,.grille-cartes,.pistes-cartes{grid-template-columns:minmax(0,1fr)}fieldset{min-width:0}.choix,.case{min-width:0}}
+@media (max-width:860px){.heros,.heros.compact{grid-template-columns:minmax(0,1fr)}}
+.heros>*,.grille>*,.packs>*,.grille-cartes>*{min-width:0}.choix>span,.choix code{min-width:0;overflow-wrap:anywhere}.grille.packs{grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr))}
+.ex ol.lignes li{flex-wrap:wrap}.ex ol.lignes li code{flex:1 1 12rem;min-width:0;white-space:pre-wrap;overflow-wrap:anywhere}
+.defi pre.code,.ex pre.code,pre.code{overflow-x:auto;max-width:100%}
+@media (max-width:480px){.at-onglets button{flex:1 1 0;justify-content:center;font-size:.92rem;padding:6px 8px}}
+
+/* ===== 25/12 soir — animations interactives de la page « Animations pour comprendre » ===== */
+.anim-liste{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;margin:10px 0 28px}details.anim-carte{min-width:0}
+details.anim-carte{background:var(--panel);border:1px solid var(--line);border-radius:var(--r2);padding:0 16px;box-shadow:var(--ombre)}details.anim-carte[open]{border-color:var(--accent)}
+details.anim-carte>summary{cursor:pointer;list-style:none;display:flex;gap:12px;align-items:flex-start;padding:12px 0}details.anim-carte>summary::-webkit-details-marker{display:none}
+.anim-num{flex:none;width:2rem;height:2rem;border-radius:50%;background:var(--accent-soft);color:var(--accent);font-weight:800;display:grid;place-items:center;font-size:.95rem}
+.anim-t{display:flex;flex-direction:column;gap:2px;min-width:0}.anim-t b{font-size:1.08rem}details.anim-carte>summary::after{content:"▸";margin-left:auto;color:var(--accent);font-weight:800;transition:transform .15s;align-self:center}details.anim-carte[open]>summary::after{transform:rotate(90deg)}
+.anim-corps{padding:0 0 16px}.anim-zone:empty{display:none}.anim-zone{margin:6px 0 10px}.anim-fiches{margin:8px 0 0}
+html.js .js-seul-non{display:none}
+/* les animations suivent le thème (variables du site), la taille du texte choisie dans « Affichage » (rem, et --zoom-texte pour le texte des dessins SVG) et l'écran étroit */
+main section.an{font-size:.9375rem;max-width:min(760px,100%);box-shadow:none}
+main .an text{font-size:min(calc(var(--an-fs,13px) * var(--zoom-texte,1)),22px)}
+main .an svg{max-width:100%}
+@media (max-width:520px){details.anim-carte{padding:0 10px}.anim-num{width:1.7rem;height:1.7rem}}

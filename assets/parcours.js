@@ -11,7 +11,7 @@
     return { n, total: faites.length, etat: n === faites.length ? 'fait' : n > 0 || (st && st.etape > 0) ? 'en-cours' : 'a-faire', etape: st ? st.etape : 0, faites };
   }
   function maj() {
-    const e = Q.lire(); let faitesTot = 0, totTot = 0, minutes = 0, reprise = null; const etatModule = {};
+    const e = Q.lire(); let faitesTot = 0, totTot = 0, minutes = 0, reprise = null; const etatModule = {}, caches = window.QDDAffichage ? window.QDDAffichage.masques() : [];   // un cours masqué (barre du haut) ne compte plus dans le résumé ni dans la reprise
     for (const p of Object.keys(plan)) for (const m of plan[p]) {
       const li = document.querySelector(`[data-module="${m.id}"][data-piste="${p}"]`); if (!li || !m.lecons.length) continue;
       const es = m.lecons.map((l) => ({ l, ...etatLecon(e, p, l) })), nF = es.filter((x) => x.etat === 'fait').length, enCours = es.find((x) => x.etat === 'en-cours'), prochaine = enCours || es.find((x) => x.etat === 'a-faire');
@@ -26,7 +26,7 @@
       es.forEach((x) => {
         const c = li.querySelector(`[data-lecon-carte="${x.l.id}"]`); if (!c) return;
         c.dataset.etat = x.etat; c.querySelector('.st').textContent = ICONE[x.etat]; const s = c.querySelector('[data-statut-lecon]'); s.textContent = x.etat === 'en-cours' ? `en cours (${x.n}/${x.total})` : ETAT[x.etat]; s.className = 'etat ' + (x.etat === 'fait' ? 'ok' : x.etat === 'en-cours' ? 'cours' : 'plus');
-        faitesTot += x.etat === 'fait' ? 1 : 0; totTot++; if (x.etat !== 'fait') minutes += x.l.duree * (1 - x.n / x.total);
+        if (!caches.includes(p)) { faitesTot += x.etat === 'fait' ? 1 : 0; totTot++; if (x.etat !== 'fait') minutes += x.l.duree * (1 - x.n / x.total); }
       });
       if (stM === 'en-cours' && !li.dataset.ouvert) { li.querySelector('details.module-detail').open = true; li.dataset.ouvert = '1'; }
     }
@@ -39,7 +39,7 @@
     if (zone) {
       const pist = document.body.dataset.piste, d = pist ? e.dernier[pist] : e.dernier._, h = d && d.href;
       let cible = null;
-      if (d && h) { const p = d.href.match(/\/(r|sql)\/lecons\//)?.[1] || pist, l = plan[p]?.flatMap((m) => m.lecons).find((x) => x.id === d.id); if (l) { const s = etatLecon(e, p, l); if (s.etat !== 'fait') cible = { p, l, s }; } }
+      if (d && h) { const p = d.href.match(/\/(r|sql|python)\/lecons\//)?.[1] || pist, l = plan[p]?.flatMap((m) => m.lecons).find((x) => x.id === d.id); if (l && !caches.includes(p)) { const s = etatLecon(e, p, l); if (s.etat !== 'fait') cible = { p, l, s }; } }
       if (cible) { zone.innerHTML = Q.carteReprise({ ...d, nb: cible.s.total, etape: cible.s.etape, etapeTitre: cible.l.etapes[cible.s.etape]?.titre || d.etapeTitre }); zone.style.setProperty('--c', d.couleur || ''); zone.hidden = false; }
       else zone.hidden = true;
     }
@@ -48,6 +48,6 @@
     Q.filtrer();
   }
   document.addEventListener('click', (ev) => { const t = ev.target.closest('.module-titre, .module-resume'); if (t) { const d = t.closest('.module-carte').querySelector('details.module-detail'); d.open = !d.open; } });
-  document.addEventListener('qdd:maj', maj); maj();
+  document.addEventListener('qdd:maj', maj); document.addEventListener('qdd:affichage', maj); maj();
   if (location.hash) { const t = document.getElementById(location.hash.slice(1)); if (t && t.matches('[data-module]')) { const d = t.querySelector('details.module-detail'); if (d) d.open = true; } }
 })();

@@ -1,8 +1,9 @@
 // « Par où je commence ? » : trois questions, une leçon conseillée. Tout est calculé dans la page (rien n'est envoyé nulle part).
-// choisir(regles, reponses) est pur : la PREMIÈRE règle dont tous les critères « si » correspondent gagne ; une règle sans « si » sert de repli.
+// choisir(regles, reponses, masques) est pur : la PREMIÈRE règle dont tous les critères « si » correspondent gagne ; une règle sans « si » sert de repli.
+// masques : les cours que la personne a retirés de sa barre (assets/affichage.js) : une règle qui y mène est sautée, on ne recommande pas un cours masqué.
 (function (g) {
   'use strict';
-  const choisir = (regles, reponses) => (regles || []).find((r) => Object.entries(r.si || {}).every(([k, v]) => reponses[k] === v)) || null;
+  const choisir = (regles, reponses, masques) => (regles || []).find((r) => !(masques || []).includes(r.piste) && Object.entries(r.si || {}).every(([k, v]) => reponses[k] === v)) || null;
   g.QDDDepart = { choisir };
   if (typeof document === 'undefined') return;
   document.addEventListener('DOMContentLoaded', () => {
@@ -18,13 +19,16 @@
       const rep = lire(); try { localStorage.setItem(CLE, JSON.stringify(rep)); } catch { /* navigation privée : tant pis */ }
       sortie.replaceChildren();
       if (donnees.questions.some((q) => !rep[q.id])) { sortie.hidden = true; return; }
-      const r = choisir(donnees.regles, rep); if (!r) { sortie.hidden = true; return; }
+      const masques = g.QDDAffichage ? g.QDDAffichage.masques() : [], voulue = choisir(donnees.regles, rep), r = choisir(donnees.regles, rep, masques);
+      if (!voulue) { sortie.hidden = true; return; }
+      if (!r) { sortie.hidden = false; sortie.append(el('h3', 'Le cours conseillé est masqué'), el('p', `Pour tes réponses, je te conseillerais ${voulue.pisteNom}, mais tu l'as retiré de ta barre du haut. Remets-le avec le bouton « Affichage » en haut de la page, ou choisis un cours dans la barre.`)); return; }
       sortie.hidden = false;
-      sortie.append(el('h3', 'Ta première leçon'), (() => { const p = el('p', '', 'depart-lecon'); p.append(lien(r.lecon, 'btn'), el('span', ` ${r.lecon.duree ? `· environ ${r.lecon.duree} min ` : ''}· ${r.piste.toUpperCase()}`, 'meta')); return p; })(), el('p', r.pourquoi));
+      sortie.append(el('h3', 'Ta première leçon'), (() => { const p = el('p', '', 'depart-lecon'); p.append(lien(r.lecon, 'btn'), el('span', ` ${r.lecon.duree ? `· environ ${r.lecon.duree} min ` : ''}· ${r.pisteNom || r.piste.toUpperCase()}`, 'meta')); return p; })(), el('p', r.pourquoi));
+      if (voulue !== r) sortie.append(el('p', `(${voulue.pisteNom} est masqué dans ta barre du haut : je te propose donc ce cours-ci.)`, 'meta'));
       if (r.puis) { const p = el('p', 'Ensuite : '); p.append(lien(r.puis)); sortie.append(p); }
-      const p2 = el('p', '', 'meta'); const a = el('a', 'Avant de commencer : ce qu\'il faut installer, dans l\'ordre'); a.href = r.avant; p2.append(a, document.createTextNode(' · tu peux changer tes réponses ci-dessus quand tu veux.')); sortie.append(p2);
+      const p2 = el('p', '', 'meta'); if (r.avant) { const a = el('a', 'Avant de commencer : ce qu\'il faut installer, dans l\'ordre'); a.href = r.avant; p2.append(a, ' · '); } p2.append('tu peux changer tes réponses ci-dessus quand tu veux.'); sortie.append(p2);
     }
-    racine.addEventListener('change', afficher);
+    racine.addEventListener('change', afficher); document.addEventListener('qdd:affichage', afficher);
     try { const s = JSON.parse(localStorage.getItem(CLE) || '{}'); for (const [k, v] of Object.entries(s)) { const i = racine.querySelector(`input[name="${CSS.escape(k)}"][value="${CSS.escape(v)}"]`); if (i) i.checked = true; } } catch { /* rien à restaurer */ }
     racine.querySelector('[data-depart-js]').hidden = false; racine.querySelectorAll('[data-depart-sans-js]').forEach((x) => { x.hidden = true; });
     afficher();
