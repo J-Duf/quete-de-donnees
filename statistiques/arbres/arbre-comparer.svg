@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 1455" width="2000" height="1455" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13">
+<title id="t">Comparer des groupes ou des conditions : quel test ?</title><desc id="d">Variable quantitative ou catégorielle, deux groupes ou plus, groupes indépendants ou appariés, forme de la distribution, variances.</desc>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<path d="M306 1039.05 H328 V751.6 H350" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M642 751.6 H664 V181 H686" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M978 181 H1000 V94 H1022" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M1314 94 H1336 V50.5 H1358" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M1314 94 H1336 V137.5 H1358" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M978 181 H1000 V268 H1022" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M1314 268 H1336 V224.5 H1358" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M1314 268 H1336 V311.5 H1358" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M642 751.6 H664 V611.5 H686" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M978 611.5 H1000 V507.25 H1022" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M1314 507.25 H1336 V442 H1358" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M1650 442 H1672 V398.5 H1694" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M1650 442 H1672 V485.5 H1694" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M1314 507.25 H1336 V572.5 H1358" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M978 611.5 H1000 V715.75 H1022" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M1314 715.75 H1336 V668 H1358" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M1314 715.75 H1336 V763.5 H1358" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M642 751.6 H664 V867.5 H686" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M642 751.6 H664 V988.5 H686" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M642 751.6 H664 V1109.5 H686" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M306 1039.05 H328 V1326.5 H350" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M642 1326.5 H664 V1257 H686" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M978 1257 H1000 V1213.5 H1022" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M978 1257 H1000 V1300.5 H1022" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M642 1326.5 H664 V1396 H686" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<rect x="14" y="1019.55" width="292" height="39" rx="8" fill="#f3f4f6" stroke="#374151" stroke-width="1.6"/>
+<text x="26" y="1042.55" fill="#111827">Quelle variable mesures-tu ?</text>
+<rect x="350" y="715.1" width="292" height="73" rx="8" fill="#f3f4f6" stroke="#374151" stroke-width="1.6"/>
+<text x="362" y="738.1" font-size="11.5" font-weight="700" fill="#374151">Une quantité (teneur, aire de pic…)</text>
+<text x="362" y="755.1" fill="#111827">Combien de groupes ou de conditions</text>
+<text x="362" y="772.1" fill="#111827">compares-tu ?</text>
+<rect x="686" y="127.5" width="292" height="107" rx="8" fill="#f3f4f6" stroke="#374151" stroke-width="1.6"/>
+<text x="698" y="150.5" font-size="11.5" font-weight="700" fill="#374151">Deux</text>
+<text x="698" y="167.5" fill="#111827">Les mêmes unités sont-elles mesurées</text>
+<text x="698" y="184.5" fill="#111827">dans les deux conditions (avant /</text>
+<text x="698" y="201.5" fill="#111827">après, deux méthodes sur le même</text>
+<text x="698" y="218.5" fill="#111827">échantillon) ?</text>
+<rect x="1022" y="23.5" width="292" height="141" rx="8" fill="#f3f4f6" stroke="#374151" stroke-width="1.6"/>
+<text x="1034" y="46.5" font-size="11.5" font-weight="700" fill="#374151">Non : groupes indépendants</text>
+<text x="1034" y="63.5" fill="#111827">Dans chaque groupe, les données</text>
+<text x="1034" y="80.5" fill="#111827">ont-elles à peu près la forme d'une</text>
+<text x="1034" y="97.5" fill="#111827">cloche, sans valeur extrême</text>
+<text x="1034" y="114.5" fill="#111827">dominante ? (diagramme Q-Q,</text>
+<text x="1034" y="131.5" fill="#111827">Shapiro-Wilk, effectifs : fiche «</text>
+<text x="1034" y="148.5" fill="#111827">normalite »)</text>
+<rect x="1358" y="14" width="292" height="73" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="1370" y="37" font-size="11.5" font-weight="700" fill="#166534">Oui</text>
+<text x="1370" y="54" fill="#111827" font-weight="700">Test t de Welch</text>
+<text x="1370" y="71" font-size="11.5" fill="#4b5563">fiche : t-welch</text>
+<rect x="1358" y="101" width="292" height="73" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="1370" y="124" font-size="11.5" font-weight="700" fill="#166534">Non</text>
+<text x="1370" y="141" fill="#111827" font-weight="700">Test de Mann-Whitney</text>
+<text x="1370" y="158" font-size="11.5" fill="#4b5563">fiche : mann-whitney</text>
+<rect x="1022" y="223" width="292" height="90" rx="8" fill="#f3f4f6" stroke="#374151" stroke-width="1.6"/>
+<text x="1034" y="246" font-size="11.5" font-weight="700" fill="#374151">Oui : mesures appariées</text>
+<text x="1034" y="263" fill="#111827">Les DIFFÉRENCES entre les deux</text>
+<text x="1034" y="280" fill="#111827">mesures ont-elles à peu près la</text>
+<text x="1034" y="297" fill="#111827">forme d'une cloche ?</text>
+<rect x="1358" y="188" width="292" height="73" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="1370" y="211" font-size="11.5" font-weight="700" fill="#166534">Oui</text>
+<text x="1370" y="228" fill="#111827" font-weight="700">Test t apparié</text>
+<text x="1370" y="245" font-size="11.5" fill="#4b5563">fiche : t-apparie</text>
+<rect x="1358" y="275" width="292" height="73" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="1370" y="298" font-size="11.5" font-weight="700" fill="#166534">Non</text>
+<text x="1370" y="315" fill="#111827" font-weight="700">Test de Wilcoxon des rangs signés</text>
+<text x="1370" y="332" font-size="11.5" fill="#4b5563">fiche : wilcoxon-signe</text>
+<rect x="686" y="575" width="292" height="73" rx="8" fill="#f3f4f6" stroke="#374151" stroke-width="1.6"/>
+<text x="698" y="598" font-size="11.5" font-weight="700" fill="#374151">Trois ou plus</text>
+<text x="698" y="615" fill="#111827">Les mêmes unités sont-elles mesurées</text>
+<text x="698" y="632" fill="#111827">dans toutes les conditions ?</text>
+<rect x="1022" y="462.25" width="292" height="90" rx="8" fill="#f3f4f6" stroke="#374151" stroke-width="1.6"/>
+<text x="1034" y="485.25" font-size="11.5" font-weight="700" fill="#374151">Non : groupes indépendants</text>
+<text x="1034" y="502.25" fill="#111827">Les résidus (écart de chaque valeur</text>
+<text x="1034" y="519.25" fill="#111827">à la moyenne de son groupe) ont-ils</text>
+<text x="1034" y="536.25" fill="#111827">à peu près la forme d'une cloche ?</text>
+<rect x="1358" y="388.5" width="292" height="107" rx="8" fill="#f3f4f6" stroke="#374151" stroke-width="1.6"/>
+<text x="1370" y="411.5" font-size="11.5" font-weight="700" fill="#374151">Oui</text>
+<text x="1370" y="428.5" fill="#111827">Les variances des groupes sont-elles</text>
+<text x="1370" y="445.5" fill="#111827">comparables ? (Brown-Forsythe,</text>
+<text x="1370" y="462.5" fill="#111827">rapport des écarts-types : fiche «</text>
+<text x="1370" y="479.5" fill="#111827">variances »)</text>
+<rect x="1694" y="362" width="292" height="73" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="1706" y="385" font-size="11.5" font-weight="700" fill="#166534">Oui</text>
+<text x="1706" y="402" fill="#111827" font-weight="700">ANOVA à un facteur + Tukey</text>
+<text x="1706" y="419" font-size="11.5" fill="#4b5563">fiche : anova-1-facteur</text>
+<rect x="1694" y="449" width="292" height="73" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="1706" y="472" font-size="11.5" font-weight="700" fill="#166534">Non</text>
+<text x="1706" y="489" fill="#111827" font-weight="700">ANOVA de Welch + Games-Howell</text>
+<text x="1706" y="506" font-size="11.5" fill="#4b5563">fiche : anova-1-facteur</text>
+<rect x="1358" y="536" width="292" height="73" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="1370" y="559" font-size="11.5" font-weight="700" fill="#166534">Non</text>
+<text x="1370" y="576" fill="#111827" font-weight="700">Kruskal-Wallis + Dunn</text>
+<text x="1370" y="593" font-size="11.5" fill="#4b5563">fiche : kruskal-wallis</text>
+<rect x="1022" y="670.75" width="292" height="90" rx="8" fill="#f3f4f6" stroke="#374151" stroke-width="1.6"/>
+<text x="1034" y="693.75" font-size="11.5" font-weight="700" fill="#374151">Oui : mesures répétées</text>
+<text x="1034" y="710.75" fill="#111827">Les résidus du modèle à blocs (sujet</text>
+<text x="1034" y="727.75" fill="#111827">+ condition) ont-ils à peu près la</text>
+<text x="1034" y="744.75" fill="#111827">forme d'une cloche ?</text>
+<rect x="1358" y="623" width="292" height="90" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="1370" y="646" font-size="11.5" font-weight="700" fill="#166534">Oui</text>
+<text x="1370" y="663" fill="#111827" font-weight="700">ANOVA à mesures répétées</text>
+<text x="1370" y="680" fill="#111827" font-weight="700">(sphéricité, Greenhouse-Geisser)</text>
+<text x="1370" y="697" font-size="11.5" fill="#4b5563">fiche : mesures-repetees</text>
+<rect x="1358" y="727" width="292" height="73" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="1370" y="750" font-size="11.5" font-weight="700" fill="#166534">Non</text>
+<text x="1370" y="767" fill="#111827" font-weight="700">Test de Friedman</text>
+<text x="1370" y="784" font-size="11.5" fill="#4b5563">fiche : mesures-repetees</text>
+<rect x="686" y="814" width="292" height="107" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="698" y="837" font-size="11.5" font-weight="700" fill="#166534">Deux facteurs croisés (ex. solvant ×</text>
+<text x="698" y="854" font-size="11.5" font-weight="700" fill="#166534">température)</text>
+<text x="698" y="871" fill="#111827" font-weight="700">ANOVA à deux facteurs croisés (+</text>
+<text x="698" y="888" fill="#111827" font-weight="700">effets simples)</text>
+<text x="698" y="905" font-size="11.5" fill="#4b5563">fiche : anova-2-facteurs</text>
+<rect x="686" y="935" width="292" height="107" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="698" y="958" font-size="11.5" font-weight="700" fill="#166534">Trois groupes ou plus, tous comparés à UN</text>
+<text x="698" y="975" font-size="11.5" font-weight="700" fill="#166534">témoin</text>
+<text x="698" y="992" fill="#111827" font-weight="700">Test de Dunnett (chaque groupe</text>
+<text x="698" y="1009" fill="#111827" font-weight="700">contre le témoin)</text>
+<text x="698" y="1026" font-size="11.5" fill="#4b5563">fiche : post-hoc-multiples</text>
+<rect x="686" y="1056" width="292" height="107" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="698" y="1079" font-size="11.5" font-weight="700" fill="#166534">Groupes à comparer en tenant compte d'une</text>
+<text x="698" y="1096" font-size="11.5" font-weight="700" fill="#166534">mesure de départ (covariable)</text>
+<text x="698" y="1113" fill="#111827" font-weight="700">ANCOVA (moyennes ajustées, pentes</text>
+<text x="698" y="1130" fill="#111827" font-weight="700">parallèles)</text>
+<text x="698" y="1147" font-size="11.5" fill="#4b5563">fiche : ancova</text>
+<rect x="350" y="1273" width="292" height="107" rx="8" fill="#f3f4f6" stroke="#374151" stroke-width="1.6"/>
+<text x="362" y="1296" font-size="11.5" font-weight="700" fill="#374151">Une catégorie (oui / non, classe, détecté ou</text>
+<text x="362" y="1313" font-size="11.5" font-weight="700" fill="#374151">non)</text>
+<text x="362" y="1330" fill="#111827">Les mêmes unités sont-elles classées</text>
+<text x="362" y="1347" fill="#111827">deux fois (deux méthodes sur les</text>
+<text x="362" y="1364" fill="#111827">mêmes échantillons) ?</text>
+<rect x="686" y="1203.5" width="292" height="107" rx="8" fill="#f3f4f6" stroke="#374151" stroke-width="1.6"/>
+<text x="698" y="1226.5" font-size="11.5" font-weight="700" fill="#374151">Non : groupes indépendants</text>
+<text x="698" y="1243.5" fill="#111827">Tous les effectifs ATTENDUS du</text>
+<text x="698" y="1260.5" fill="#111827">tableau croisé sont-ils au moins 5 ?</text>
+<text x="698" y="1277.5" fill="#111827">(res$expected en R, expected_freq en</text>
+<text x="698" y="1294.5" fill="#111827">Python)</text>
+<rect x="1022" y="1177" width="292" height="73" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="1034" y="1200" font-size="11.5" font-weight="700" fill="#166534">Oui</text>
+<text x="1034" y="1217" fill="#111827" font-weight="700">Test du khi-deux d'indépendance</text>
+<text x="1034" y="1234" font-size="11.5" fill="#4b5563">fiche : khi2-fisher</text>
+<rect x="1022" y="1264" width="292" height="73" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="1034" y="1287" font-size="11.5" font-weight="700" fill="#166534">Non</text>
+<text x="1034" y="1304" fill="#111827" font-weight="700">Test exact de Fisher</text>
+<text x="1034" y="1321" font-size="11.5" fill="#4b5563">fiche : khi2-fisher</text>
+<rect x="686" y="1351" width="292" height="90" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="698" y="1374" font-size="11.5" font-weight="700" fill="#166534">Oui : résultats binaires appariés</text>
+<text x="698" y="1391" fill="#111827" font-weight="700">Test de McNemar (exact si peu de</text>
+<text x="698" y="1408" fill="#111827" font-weight="700">paires discordantes)</text>
+<text x="698" y="1425" font-size="11.5" fill="#4b5563">fiche : mcnemar</text>
+</svg>

@@ -1,0 +1,17 @@
+groupe;
+T1;temoin
+T2;temoin
+T3;temoin
+T4;temoin
+T5;temoin
+T6;temoin
+X1;traite
+X2;traite
+X3;traite
+X4;traite
+X5;traite
+X6;traite
+QC1;QC
+QC2;QC
+QC3;QC
+QC4;QC

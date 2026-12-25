@@ -1,0 +1,433 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2336 5747" width="2336" height="5747" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13">
+<title id="t">Quel test choisir ? Arbre de décision général</title><desc id="d">Quatre objectifs (comparer, associer, prédire, décrire), puis type de variable, nombre de groupes, appariement, forme de la distribution, effectifs attendus : le test conseillé est dans les cases vertes ; les cases pointillées sont prévues.</desc>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<path d="M306 3869.388958333334 H328 V1039.05 H350" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M642 1039.05 H664 V751.6 H686" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M978 751.6 H1000 V181 H1022" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M1314 181 H1336 V94 H1358" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M1650 94 H1672 V50.5 H1694" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M1650 94 H1672 V137.5 H1694" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M1314 181 H1336 V268 H1358" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M1650 268 H1672 V224.5 H1694" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M1650 268 H1672 V311.5 H1694" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M978 751.6 H1000 V611.5 H1022" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M1314 611.5 H1336 V507.25 H1358" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M1650 507.25 H1672 V442 H1694" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M1986 442 H2008 V398.5 H2030" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M1986 442 H2008 V485.5 H2030" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M1650 507.25 H1672 V572.5 H1694" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M1314 611.5 H1336 V715.75 H1358" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M1650 715.75 H1672 V668 H1694" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M1650 715.75 H1672 V763.5 H1694" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M978 751.6 H1000 V867.5 H1022" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M978 751.6 H1000 V988.5 H1022" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M978 751.6 H1000 V1109.5 H1022" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M642 1039.05 H664 V1326.5 H686" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M978 1326.5 H1000 V1257 H1022" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M1314 1257 H1336 V1213.5 H1358" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M1314 1257 H1336 V1300.5 H1358" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M978 1326.5 H1000 V1396 H1022" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M306 3869.388958333334 H328 V1650.3333333333333 H350" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M642 1650.3333333333333 H664 V1508.5 H686" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M642 1650.3333333333333 H664 V1656 H686" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M978 1656 H1000 V1612.5 H1022" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M978 1656 H1000 V1699.5 H1022" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M642 1650.3333333333333 H664 V1786.5 H686" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M306 3869.388958333334 H328 V2144.8333333333335 H350" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M642 2144.8333333333335 H664 V1882 H686" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M642 2144.8333333333335 H664 V1977.5 H686" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M642 2144.8333333333335 H664 V2081.5 H686" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M642 2144.8333333333335 H664 V2194 H686" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M642 2144.8333333333335 H664 V2306.5 H686" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M642 2144.8333333333335 H664 V2427.5 H686" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M306 3869.388958333334 H328 V2939.0625 H350" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M642 2939.0625 H664 V2548.5 H686" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M642 2939.0625 H664 V2661 H686" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M642 2939.0625 H664 V2765 H686" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M642 2939.0625 H664 V2869 H686" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M642 2939.0625 H664 V2981.5 H686" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M642 2939.0625 H664 V3102.5 H686" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M642 2939.0625 H664 V3232 H686" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M642 2939.0625 H664 V3353 H686" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M306 3869.388958333334 H328 V3474 H350" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M306 3869.388958333334 H328 V3595 H350" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M306 3869.388958333334 H328 V3699 H350" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M306 3869.388958333334 H328 V3794.5 H350" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M306 3869.388958333334 H328 V3890 H350" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M306 3869.388958333334 H328 V4002.5 H350" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M306 3869.388958333334 H328 V4132 H350" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M306 3869.388958333334 H328 V4244.5 H350" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M306 3869.388958333334 H328 V4348.5 H350" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M306 3869.388958333334 H328 V4461 H350" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M306 3869.388958333334 H328 V4565 H350" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M306 3869.388958333334 H328 V4686 H350" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M306 3869.388958333334 H328 V4815.5 H350" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M306 3869.388958333334 H328 V4936.5 H350" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M306 3869.388958333334 H328 V5299.5 H350" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M642 5299.5 H664 V5057.5 H686" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M642 5299.5 H664 V5178.5 H686" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M642 5299.5 H664 V5299.5 H686" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M642 5299.5 H664 V5420.5 H686" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M642 5299.5 H664 V5541.5 H686" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<path d="M306 3869.388958333334 H328 V5671 H350" fill="none" stroke="#6b7280" stroke-width="1.4"/>
+<rect x="14" y="3849.888958333334" width="292" height="39" rx="8" fill="#f3f4f6" stroke="#374151" stroke-width="1.6"/>
+<text x="26" y="3872.888958333334" fill="#111827">Que veux-tu faire avec tes données ?</text>
+<rect x="350" y="1011.05" width="292" height="56" rx="8" fill="#f3f4f6" stroke="#374151" stroke-width="1.6"/>
+<text x="362" y="1034.05" font-size="11.5" font-weight="700" fill="#374151">Comparer des groupes ou des conditions</text>
+<text x="362" y="1051.05" fill="#111827">Quelle variable mesures-tu ?</text>
+<rect x="686" y="715.1" width="292" height="73" rx="8" fill="#f3f4f6" stroke="#374151" stroke-width="1.6"/>
+<text x="698" y="738.1" font-size="11.5" font-weight="700" fill="#374151">Une quantité (teneur, aire de pic…)</text>
+<text x="698" y="755.1" fill="#111827">Combien de groupes ou de conditions</text>
+<text x="698" y="772.1" fill="#111827">compares-tu ?</text>
+<rect x="1022" y="127.5" width="292" height="107" rx="8" fill="#f3f4f6" stroke="#374151" stroke-width="1.6"/>
+<text x="1034" y="150.5" font-size="11.5" font-weight="700" fill="#374151">Deux</text>
+<text x="1034" y="167.5" fill="#111827">Les mêmes unités sont-elles mesurées</text>
+<text x="1034" y="184.5" fill="#111827">dans les deux conditions (avant /</text>
+<text x="1034" y="201.5" fill="#111827">après, deux méthodes sur le même</text>
+<text x="1034" y="218.5" fill="#111827">échantillon) ?</text>
+<rect x="1358" y="23.5" width="292" height="141" rx="8" fill="#f3f4f6" stroke="#374151" stroke-width="1.6"/>
+<text x="1370" y="46.5" font-size="11.5" font-weight="700" fill="#374151">Non : groupes indépendants</text>
+<text x="1370" y="63.5" fill="#111827">Dans chaque groupe, les données</text>
+<text x="1370" y="80.5" fill="#111827">ont-elles à peu près la forme d'une</text>
+<text x="1370" y="97.5" fill="#111827">cloche, sans valeur extrême</text>
+<text x="1370" y="114.5" fill="#111827">dominante ? (diagramme Q-Q,</text>
+<text x="1370" y="131.5" fill="#111827">Shapiro-Wilk, effectifs : fiche «</text>
+<text x="1370" y="148.5" fill="#111827">normalite »)</text>
+<rect x="1694" y="14" width="292" height="73" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="1706" y="37" font-size="11.5" font-weight="700" fill="#166534">Oui</text>
+<text x="1706" y="54" fill="#111827" font-weight="700">Test t de Welch</text>
+<text x="1706" y="71" font-size="11.5" fill="#4b5563">fiche : t-welch</text>
+<rect x="1694" y="101" width="292" height="73" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="1706" y="124" font-size="11.5" font-weight="700" fill="#166534">Non</text>
+<text x="1706" y="141" fill="#111827" font-weight="700">Test de Mann-Whitney</text>
+<text x="1706" y="158" font-size="11.5" fill="#4b5563">fiche : mann-whitney</text>
+<rect x="1358" y="223" width="292" height="90" rx="8" fill="#f3f4f6" stroke="#374151" stroke-width="1.6"/>
+<text x="1370" y="246" font-size="11.5" font-weight="700" fill="#374151">Oui : mesures appariées</text>
+<text x="1370" y="263" fill="#111827">Les DIFFÉRENCES entre les deux</text>
+<text x="1370" y="280" fill="#111827">mesures ont-elles à peu près la</text>
+<text x="1370" y="297" fill="#111827">forme d'une cloche ?</text>
+<rect x="1694" y="188" width="292" height="73" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="1706" y="211" font-size="11.5" font-weight="700" fill="#166534">Oui</text>
+<text x="1706" y="228" fill="#111827" font-weight="700">Test t apparié</text>
+<text x="1706" y="245" font-size="11.5" fill="#4b5563">fiche : t-apparie</text>
+<rect x="1694" y="275" width="292" height="73" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="1706" y="298" font-size="11.5" font-weight="700" fill="#166534">Non</text>
+<text x="1706" y="315" fill="#111827" font-weight="700">Test de Wilcoxon des rangs signés</text>
+<text x="1706" y="332" font-size="11.5" fill="#4b5563">fiche : wilcoxon-signe</text>
+<rect x="1022" y="575" width="292" height="73" rx="8" fill="#f3f4f6" stroke="#374151" stroke-width="1.6"/>
+<text x="1034" y="598" font-size="11.5" font-weight="700" fill="#374151">Trois ou plus</text>
+<text x="1034" y="615" fill="#111827">Les mêmes unités sont-elles mesurées</text>
+<text x="1034" y="632" fill="#111827">dans toutes les conditions ?</text>
+<rect x="1358" y="462.25" width="292" height="90" rx="8" fill="#f3f4f6" stroke="#374151" stroke-width="1.6"/>
+<text x="1370" y="485.25" font-size="11.5" font-weight="700" fill="#374151">Non : groupes indépendants</text>
+<text x="1370" y="502.25" fill="#111827">Les résidus (écart de chaque valeur</text>
+<text x="1370" y="519.25" fill="#111827">à la moyenne de son groupe) ont-ils</text>
+<text x="1370" y="536.25" fill="#111827">à peu près la forme d'une cloche ?</text>
+<rect x="1694" y="388.5" width="292" height="107" rx="8" fill="#f3f4f6" stroke="#374151" stroke-width="1.6"/>
+<text x="1706" y="411.5" font-size="11.5" font-weight="700" fill="#374151">Oui</text>
+<text x="1706" y="428.5" fill="#111827">Les variances des groupes sont-elles</text>
+<text x="1706" y="445.5" fill="#111827">comparables ? (Brown-Forsythe,</text>
+<text x="1706" y="462.5" fill="#111827">rapport des écarts-types : fiche «</text>
+<text x="1706" y="479.5" fill="#111827">variances »)</text>
+<rect x="2030" y="362" width="292" height="73" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="2042" y="385" font-size="11.5" font-weight="700" fill="#166534">Oui</text>
+<text x="2042" y="402" fill="#111827" font-weight="700">ANOVA à un facteur + Tukey</text>
+<text x="2042" y="419" font-size="11.5" fill="#4b5563">fiche : anova-1-facteur</text>
+<rect x="2030" y="449" width="292" height="73" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="2042" y="472" font-size="11.5" font-weight="700" fill="#166534">Non</text>
+<text x="2042" y="489" fill="#111827" font-weight="700">ANOVA de Welch + Games-Howell</text>
+<text x="2042" y="506" font-size="11.5" fill="#4b5563">fiche : anova-1-facteur</text>
+<rect x="1694" y="536" width="292" height="73" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="1706" y="559" font-size="11.5" font-weight="700" fill="#166534">Non</text>
+<text x="1706" y="576" fill="#111827" font-weight="700">Kruskal-Wallis + Dunn</text>
+<text x="1706" y="593" font-size="11.5" fill="#4b5563">fiche : kruskal-wallis</text>
+<rect x="1358" y="670.75" width="292" height="90" rx="8" fill="#f3f4f6" stroke="#374151" stroke-width="1.6"/>
+<text x="1370" y="693.75" font-size="11.5" font-weight="700" fill="#374151">Oui : mesures répétées</text>
+<text x="1370" y="710.75" fill="#111827">Les résidus du modèle à blocs (sujet</text>
+<text x="1370" y="727.75" fill="#111827">+ condition) ont-ils à peu près la</text>
+<text x="1370" y="744.75" fill="#111827">forme d'une cloche ?</text>
+<rect x="1694" y="623" width="292" height="90" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="1706" y="646" font-size="11.5" font-weight="700" fill="#166534">Oui</text>
+<text x="1706" y="663" fill="#111827" font-weight="700">ANOVA à mesures répétées</text>
+<text x="1706" y="680" fill="#111827" font-weight="700">(sphéricité, Greenhouse-Geisser)</text>
+<text x="1706" y="697" font-size="11.5" fill="#4b5563">fiche : mesures-repetees</text>
+<rect x="1694" y="727" width="292" height="73" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="1706" y="750" font-size="11.5" font-weight="700" fill="#166534">Non</text>
+<text x="1706" y="767" fill="#111827" font-weight="700">Test de Friedman</text>
+<text x="1706" y="784" font-size="11.5" fill="#4b5563">fiche : mesures-repetees</text>
+<rect x="1022" y="814" width="292" height="107" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="1034" y="837" font-size="11.5" font-weight="700" fill="#166534">Deux facteurs croisés (ex. solvant ×</text>
+<text x="1034" y="854" font-size="11.5" font-weight="700" fill="#166534">température)</text>
+<text x="1034" y="871" fill="#111827" font-weight="700">ANOVA à deux facteurs croisés (+</text>
+<text x="1034" y="888" fill="#111827" font-weight="700">effets simples)</text>
+<text x="1034" y="905" font-size="11.5" fill="#4b5563">fiche : anova-2-facteurs</text>
+<rect x="1022" y="935" width="292" height="107" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="1034" y="958" font-size="11.5" font-weight="700" fill="#166534">Trois groupes ou plus, tous comparés à UN</text>
+<text x="1034" y="975" font-size="11.5" font-weight="700" fill="#166534">témoin</text>
+<text x="1034" y="992" fill="#111827" font-weight="700">Test de Dunnett (chaque groupe</text>
+<text x="1034" y="1009" fill="#111827" font-weight="700">contre le témoin)</text>
+<text x="1034" y="1026" font-size="11.5" fill="#4b5563">fiche : post-hoc-multiples</text>
+<rect x="1022" y="1056" width="292" height="107" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="1034" y="1079" font-size="11.5" font-weight="700" fill="#166534">Groupes à comparer en tenant compte d'une</text>
+<text x="1034" y="1096" font-size="11.5" font-weight="700" fill="#166534">mesure de départ (covariable)</text>
+<text x="1034" y="1113" fill="#111827" font-weight="700">ANCOVA (moyennes ajustées, pentes</text>
+<text x="1034" y="1130" fill="#111827" font-weight="700">parallèles)</text>
+<text x="1034" y="1147" font-size="11.5" fill="#4b5563">fiche : ancova</text>
+<rect x="686" y="1273" width="292" height="107" rx="8" fill="#f3f4f6" stroke="#374151" stroke-width="1.6"/>
+<text x="698" y="1296" font-size="11.5" font-weight="700" fill="#374151">Une catégorie (oui / non, classe, détecté ou</text>
+<text x="698" y="1313" font-size="11.5" font-weight="700" fill="#374151">non)</text>
+<text x="698" y="1330" fill="#111827">Les mêmes unités sont-elles classées</text>
+<text x="698" y="1347" fill="#111827">deux fois (deux méthodes sur les</text>
+<text x="698" y="1364" fill="#111827">mêmes échantillons) ?</text>
+<rect x="1022" y="1203.5" width="292" height="107" rx="8" fill="#f3f4f6" stroke="#374151" stroke-width="1.6"/>
+<text x="1034" y="1226.5" font-size="11.5" font-weight="700" fill="#374151">Non : groupes indépendants</text>
+<text x="1034" y="1243.5" fill="#111827">Tous les effectifs ATTENDUS du</text>
+<text x="1034" y="1260.5" fill="#111827">tableau croisé sont-ils au moins 5 ?</text>
+<text x="1034" y="1277.5" fill="#111827">(res$expected en R, expected_freq en</text>
+<text x="1034" y="1294.5" fill="#111827">Python)</text>
+<rect x="1358" y="1177" width="292" height="73" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="1370" y="1200" font-size="11.5" font-weight="700" fill="#166534">Oui</text>
+<text x="1370" y="1217" fill="#111827" font-weight="700">Test du khi-deux d'indépendance</text>
+<text x="1370" y="1234" font-size="11.5" fill="#4b5563">fiche : khi2-fisher</text>
+<rect x="1358" y="1264" width="292" height="73" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="1370" y="1287" font-size="11.5" font-weight="700" fill="#166534">Non</text>
+<text x="1370" y="1304" fill="#111827" font-weight="700">Test exact de Fisher</text>
+<text x="1370" y="1321" font-size="11.5" fill="#4b5563">fiche : khi2-fisher</text>
+<rect x="1022" y="1351" width="292" height="90" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="1034" y="1374" font-size="11.5" font-weight="700" fill="#166534">Oui : résultats binaires appariés</text>
+<text x="1034" y="1391" fill="#111827" font-weight="700">Test de McNemar (exact si peu de</text>
+<text x="1034" y="1408" fill="#111827" font-weight="700">paires discordantes)</text>
+<text x="1034" y="1425" font-size="11.5" fill="#4b5563">fiche : mcnemar</text>
+<rect x="350" y="1622.3333333333333" width="292" height="56" rx="8" fill="#f3f4f6" stroke="#374151" stroke-width="1.6"/>
+<text x="362" y="1645.3333333333333" font-size="11.5" font-weight="700" fill="#374151">Voir si deux variables sont liées</text>
+<text x="362" y="1662.3333333333333" fill="#111827">Quels types de variables relies-tu ?</text>
+<rect x="686" y="1455" width="292" height="107" rx="18" fill="#ffffff" stroke="#6b7280" stroke-width="1.6" stroke-dasharray="3 3"/>
+<text x="698" y="1478" font-size="11.5" font-weight="700" fill="#6b7280">Deux catégories</text>
+<text x="698" y="1495" fill="#111827">voir plus haut : Tous les effectifs</text>
+<text x="698" y="1512" fill="#111827">ATTENDUS du tableau croisé sont-ils</text>
+<text x="698" y="1529" fill="#111827">au moins 5 ? (res$expected en R,</text>
+<text x="698" y="1546" fill="#111827">expected_freq en Python)</text>
+<rect x="686" y="1611" width="292" height="90" rx="8" fill="#f3f4f6" stroke="#374151" stroke-width="1.6"/>
+<text x="698" y="1634" font-size="11.5" font-weight="700" fill="#374151">Deux quantités</text>
+<text x="698" y="1651" fill="#111827">Le nuage de points ressemble-t-il à</text>
+<text x="698" y="1668" fill="#111827">une droite, sans valeur extrême ni</text>
+<text x="698" y="1685" fill="#111827">forte asymétrie ?</text>
+<rect x="1022" y="1576" width="292" height="73" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="1034" y="1599" font-size="11.5" font-weight="700" fill="#166534">Oui</text>
+<text x="1034" y="1616" fill="#111827" font-weight="700">Corrélation de Pearson</text>
+<text x="1034" y="1633" font-size="11.5" fill="#4b5563">fiche : pearson-spearman</text>
+<rect x="1022" y="1663" width="292" height="73" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="1034" y="1686" font-size="11.5" font-weight="700" fill="#166534">Non : relation monotone ou valeurs extrêmes</text>
+<text x="1034" y="1703" fill="#111827" font-weight="700">Corrélation de Spearman</text>
+<text x="1034" y="1720" font-size="11.5" fill="#4b5563">fiche : pearson-spearman</text>
+<rect x="686" y="1750" width="292" height="73" rx="18" fill="#ffffff" stroke="#6b7280" stroke-width="1.6" stroke-dasharray="3 3"/>
+<text x="698" y="1773" font-size="11.5" font-weight="700" fill="#6b7280">Une quantité et une catégorie</text>
+<text x="698" y="1790" fill="#111827">voir plus haut : Combien de groupes</text>
+<text x="698" y="1807" fill="#111827">ou de conditions compares-tu ?</text>
+<rect x="350" y="2099.8333333333335" width="292" height="90" rx="8" fill="#f3f4f6" stroke="#374151" stroke-width="1.6"/>
+<text x="362" y="2122.8333333333335" font-size="11.5" font-weight="700" fill="#374151">Comparer deux méthodes ou deux lecteurs</text>
+<text x="362" y="2139.8333333333335" font-size="11.5" font-weight="700" fill="#374151">(accord)</text>
+<text x="362" y="2156.8333333333335" fill="#111827">Que mesurent les deux méthodes ou</text>
+<text x="362" y="2173.8333333333335" fill="#111827">les deux lecteurs ?</text>
+<rect x="686" y="1837" width="292" height="90" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="698" y="1860" font-size="11.5" font-weight="700" fill="#166534">Deux lecteurs, des catégories (classes IHC…)</text>
+<text x="698" y="1877" fill="#111827" font-weight="700">Kappa de Cohen (pondéré si les</text>
+<text x="698" y="1894" fill="#111827" font-weight="700">classes sont ordonnées)</text>
+<text x="698" y="1911" font-size="11.5" fill="#4b5563">fiche : kappa</text>
+<rect x="686" y="1941" width="292" height="73" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="698" y="1964" font-size="11.5" font-weight="700" fill="#166534">Plus de deux lecteurs, des catégories</text>
+<text x="698" y="1981" fill="#111827" font-weight="700">Kappa de Fleiss</text>
+<text x="698" y="1998" font-size="11.5" fill="#4b5563">fiche : fleiss</text>
+<rect x="686" y="2028" width="292" height="107" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="698" y="2051" font-size="11.5" font-weight="700" fill="#166534">Deux méthodes, une quantité : décrire</text>
+<text x="698" y="2068" font-size="11.5" font-weight="700" fill="#166534">l'écart</text>
+<text x="698" y="2085" fill="#111827" font-weight="700">Bland-Altman et coefficient de</text>
+<text x="698" y="2102" fill="#111827" font-weight="700">concordance de Lin</text>
+<text x="698" y="2119" font-size="11.5" fill="#4b5563">fiche : bland-altman-ccc</text>
+<rect x="686" y="2149" width="292" height="90" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="698" y="2172" font-size="11.5" font-weight="700" fill="#166534">Deux méthodes, une quantité : régression</text>
+<text x="698" y="2189" font-size="11.5" font-weight="700" fill="#166534">avec erreurs des deux côtés</text>
+<text x="698" y="2206" fill="#111827" font-weight="700">Régression de Deming / Theil-Sen</text>
+<text x="698" y="2223" font-size="11.5" fill="#4b5563">fiche : deming-theil-sen</text>
+<rect x="686" y="2253" width="292" height="107" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="698" y="2276" font-size="11.5" font-weight="700" fill="#166534">Répétabilité et fidélité (réplicats en</text>
+<text x="698" y="2293" font-size="11.5" font-weight="700" fill="#166534">séries)</text>
+<text x="698" y="2310" fill="#111827" font-weight="700">Composantes de variance et ICC par</text>
+<text x="698" y="2327" fill="#111827" font-weight="700">ANOVA</text>
+<text x="698" y="2344" font-size="11.5" fill="#4b5563">fiche : icc-fidelite</text>
+<rect x="686" y="2374" width="292" height="107" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="698" y="2397" font-size="11.5" font-weight="700" fill="#166534">Deux méthodes, une quantité : régression</text>
+<text x="698" y="2414" font-size="11.5" font-weight="700" fill="#166534">robuste sans hypothèse de normalité</text>
+<text x="698" y="2431" font-size="11.5" font-weight="700" fill="#166534">(Passing-Bablok)</text>
+<text x="698" y="2448" fill="#111827" font-weight="700">Régression de Passing-Bablok</text>
+<text x="698" y="2465" font-size="11.5" fill="#4b5563">fiche : passing-bablok</text>
+<rect x="350" y="2902.5625" width="292" height="73" rx="8" fill="#f3f4f6" stroke="#374151" stroke-width="1.6"/>
+<text x="362" y="2925.5625" font-size="11.5" font-weight="700" fill="#374151">Prédire une variable à partir d'autres</text>
+<text x="362" y="2942.5625" fill="#111827">Quelle réponse veux-tu prédire ou</text>
+<text x="362" y="2959.5625" fill="#111827">modéliser ?</text>
+<rect x="686" y="2495" width="292" height="107" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="698" y="2518" font-size="11.5" font-weight="700" fill="#166534">Une quantité, relation à peu près linéaire</text>
+<text x="698" y="2535" fill="#111827" font-weight="700">Régression linéaire simple</text>
+<text x="698" y="2552" fill="#111827" font-weight="700">(diagnostics, prédiction,</text>
+<text x="698" y="2569" fill="#111827" font-weight="700">pondération)</text>
+<text x="698" y="2586" font-size="11.5" fill="#4b5563">fiche : regression-lineaire</text>
+<rect x="686" y="2616" width="292" height="90" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="698" y="2639" font-size="11.5" font-weight="700" fill="#166534">Une quantité, courbe sigmoïde (dose-réponse)</text>
+<text x="698" y="2656" fill="#111827" font-weight="700">Régression non linéaire</text>
+<text x="698" y="2673" fill="#111827" font-weight="700">(dose-réponse à 4 paramètres)</text>
+<text x="698" y="2690" font-size="11.5" fill="#4b5563">fiche : regression-non-lineaire</text>
+<rect x="686" y="2720" width="292" height="90" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="698" y="2743" font-size="11.5" font-weight="700" fill="#166534">Une proportion ou une classe (oui / non)</text>
+<text x="698" y="2760" fill="#111827" font-weight="700">Modèle linéaire généralisé :</text>
+<text x="698" y="2777" fill="#111827" font-weight="700">régression logistique ou de Poisson</text>
+<text x="698" y="2794" font-size="11.5" fill="#4b5563">fiche : glm</text>
+<rect x="686" y="2824" width="292" height="90" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="698" y="2847" font-size="11.5" font-weight="700" fill="#166534">Beaucoup de variables corrélées (PLS)</text>
+<text x="698" y="2864" fill="#111827" font-weight="700">Régression PLS / PLS-DA (validation</text>
+<text x="698" y="2881" fill="#111827" font-weight="700">croisée obligatoire)</text>
+<text x="698" y="2898" font-size="11.5" fill="#4b5563">fiche : pls-da</text>
+<rect x="686" y="2928" width="292" height="107" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="698" y="2951" font-size="11.5" font-weight="700" fill="#166534">Mêmes unités mesurées plusieurs fois,</text>
+<text x="698" y="2968" font-size="11.5" font-weight="700" fill="#166534">données manquantes</text>
+<text x="698" y="2985" fill="#111827" font-weight="700">Modèle linéaire mixte (sujet en</text>
+<text x="698" y="3002" fill="#111827" font-weight="700">effet aléatoire)</text>
+<text x="698" y="3019" font-size="11.5" fill="#4b5563">fiche : modele-mixte</text>
+<rect x="686" y="3049" width="292" height="107" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="698" y="3072" font-size="11.5" font-weight="700" fill="#166534">Une quantité expliquée par plusieurs</text>
+<text x="698" y="3089" font-size="11.5" font-weight="700" fill="#166534">variables</text>
+<text x="698" y="3106" fill="#111827" font-weight="700">Régression linéaire multiple (VIF,</text>
+<text x="698" y="3123" fill="#111827" font-weight="700">comparaison de modèles)</text>
+<text x="698" y="3140" font-size="11.5" fill="#4b5563">fiche : regression-multiple</text>
+<rect x="686" y="3170" width="292" height="124" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="698" y="3193" font-size="11.5" font-weight="700" fill="#166534">Une classe à partir de mesures</text>
+<text x="698" y="3210" font-size="11.5" font-weight="700" fill="#166534">(classification)</text>
+<text x="698" y="3227" fill="#111827" font-weight="700">Classification supervisée avec</text>
+<text x="698" y="3244" fill="#111827" font-weight="700">validation croisée (logistique,</text>
+<text x="698" y="3261" fill="#111827" font-weight="700">arbre)</text>
+<text x="698" y="3278" font-size="11.5" fill="#4b5563">fiche : classification-supervisee</text>
+<rect x="686" y="3308" width="292" height="90" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="698" y="3331" font-size="11.5" font-weight="700" fill="#166534">Un comptage sur-dispersé (variance &gt;</text>
+<text x="698" y="3348" font-size="11.5" font-weight="700" fill="#166534">moyenne)</text>
+<text x="698" y="3365" fill="#111827" font-weight="700">Régression binomiale négative</text>
+<text x="698" y="3382" font-size="11.5" fill="#4b5563">fiche : binomiale-negative</text>
+<rect x="350" y="3412" width="292" height="124" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="362" y="3435" font-size="11.5" font-weight="700" fill="#166534">Décrire et explorer (forme, valeurs</text>
+<text x="362" y="3452" font-size="11.5" font-weight="700" fill="#166534">extrêmes)</text>
+<text x="362" y="3469" fill="#111827" font-weight="700">Décrire et diagnostiquer :</text>
+<text x="362" y="3486" fill="#111827" font-weight="700">normalité, variances, valeurs</text>
+<text x="362" y="3503" fill="#111827" font-weight="700">aberrantes</text>
+<text x="362" y="3520" font-size="11.5" fill="#4b5563">fiche : normalite</text>
+<rect x="350" y="3550" width="292" height="90" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="362" y="3573" font-size="11.5" font-weight="700" fill="#166534">Résumer beaucoup de variables à la fois</text>
+<text x="362" y="3590" fill="#111827" font-weight="700">Analyse en composantes principales</text>
+<text x="362" y="3607" fill="#111827" font-weight="700">(ACP)</text>
+<text x="362" y="3624" font-size="11.5" fill="#4b5563">fiche : acp</text>
+<rect x="350" y="3654" width="292" height="90" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="362" y="3677" font-size="11.5" font-weight="700" fill="#166534">Étudier des événements rares ou des extrêmes</text>
+<text x="362" y="3694" fill="#111827" font-weight="700">Poisson, Clopper-Pearson, règle des</text>
+<text x="362" y="3711" fill="#111827" font-weight="700">trois, valeurs extrêmes</text>
+<text x="362" y="3728" font-size="11.5" fill="#4b5563">fiche : evenements-rares</text>
+<rect x="350" y="3758" width="292" height="73" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="362" y="3781" font-size="11.5" font-weight="700" fill="#166534">Montrer que deux groupes sont équivalents</text>
+<text x="362" y="3798" fill="#111827" font-weight="700">Équivalence / non-infériorité : TOST</text>
+<text x="362" y="3815" font-size="11.5" fill="#4b5563">fiche : equivalence-tost</text>
+<rect x="350" y="3845" width="292" height="90" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="362" y="3868" font-size="11.5" font-weight="700" fill="#166534">Tester ou estimer sans loi théorique</text>
+<text x="362" y="3885" font-size="11.5" font-weight="700" fill="#166534">(permutation, bootstrap)</text>
+<text x="362" y="3902" fill="#111827" font-weight="700">Test de permutation et bootstrap</text>
+<text x="362" y="3919" font-size="11.5" fill="#4b5563">fiche : permutation-bootstrap</text>
+<rect x="350" y="3949" width="292" height="107" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="362" y="3972" font-size="11.5" font-weight="700" fill="#166534">Évaluer un score ou un classifieur (ROC,</text>
+<text x="362" y="3989" font-size="11.5" font-weight="700" fill="#166534">AUC)</text>
+<text x="362" y="4006" fill="#111827" font-weight="700">Courbe ROC et AUC (+ seuil,</text>
+<text x="362" y="4023" fill="#111827" font-weight="700">intervalle bootstrap)</text>
+<text x="362" y="4040" font-size="11.5" fill="#4b5563">fiche : roc-auc</text>
+<rect x="350" y="4070" width="292" height="124" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="362" y="4093" font-size="11.5" font-weight="700" fill="#166534">Valider une méthode analytique (étalonnage,</text>
+<text x="362" y="4110" font-size="11.5" font-weight="700" fill="#166534">LOD / LOQ, fidélité)</text>
+<text x="362" y="4127" fill="#111827" font-weight="700">Validation de méthode : linéarité,</text>
+<text x="362" y="4144" fill="#111827" font-weight="700">LOD / LOQ, justesse, répétabilité</text>
+<text x="362" y="4161" fill="#111827" font-weight="700">(ICH Q2)</text>
+<text x="362" y="4178" font-size="11.5" fill="#4b5563">fiche : validation-methode</text>
+<rect x="350" y="4208" width="292" height="73" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="362" y="4231" font-size="11.5" font-weight="700" fill="#166534">Étudier un délai avant un événement (survie)</text>
+<text x="362" y="4248" fill="#111827" font-weight="700">Kaplan-Meier, log-rank, Cox</text>
+<text x="362" y="4265" font-size="11.5" fill="#4b5563">fiche : survie</text>
+<rect x="350" y="4295" width="292" height="107" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="362" y="4318" font-size="11.5" font-weight="700" fill="#166534">Suivre une méthode dans le temps (carte de</text>
+<text x="362" y="4335" font-size="11.5" font-weight="700" fill="#166534">contrôle)</text>
+<text x="362" y="4352" fill="#111827" font-weight="700">Cartes de contrôle : Shewhart,</text>
+<text x="362" y="4369" fill="#111827" font-weight="700">règles de Westgard, CUSUM</text>
+<text x="362" y="4386" font-size="11.5" fill="#4b5563">fiche : cartes-de-controle</text>
+<rect x="350" y="4416" width="292" height="90" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="362" y="4439" font-size="11.5" font-weight="700" fill="#166534">Calculer l'incertitude d'un résultat (GUM)</text>
+<text x="362" y="4456" fill="#111827" font-weight="700">Propagation des incertitudes et</text>
+<text x="362" y="4473" fill="#111827" font-weight="700">incertitude élargie</text>
+<text x="362" y="4490" font-size="11.5" fill="#4b5563">fiche : incertitude-mesure</text>
+<rect x="350" y="4520" width="292" height="90" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="362" y="4543" font-size="11.5" font-weight="700" fill="#166534">Mesures successives dans le temps (série</text>
+<text x="362" y="4560" font-size="11.5" font-weight="700" fill="#166534">temporelle)</text>
+<text x="362" y="4577" fill="#111827" font-weight="700">Autocorrélation, Ljung-Box, AR(1)</text>
+<text x="362" y="4594" font-size="11.5" fill="#4b5563">fiche : series-temporelles</text>
+<rect x="350" y="4624" width="292" height="124" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="362" y="4647" font-size="11.5" font-weight="700" fill="#166534">Combiner plusieurs études ou laboratoires</text>
+<text x="362" y="4664" font-size="11.5" font-weight="700" fill="#166534">(méta-analyse)</text>
+<text x="362" y="4681" fill="#111827" font-weight="700">Méta-analyse : effet fixe, effet</text>
+<text x="362" y="4698" fill="#111827" font-weight="700">aléatoire (DL), Q, I², diagramme en</text>
+<text x="362" y="4715" fill="#111827" font-weight="700">forêt</text>
+<text x="362" y="4732" font-size="11.5" fill="#4b5563">fiche : meta-analyse</text>
+<rect x="350" y="4762" width="292" height="107" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="362" y="4785" font-size="11.5" font-weight="700" fill="#166534">Regrouper des échantillons sans classes</text>
+<text x="362" y="4802" font-size="11.5" font-weight="700" fill="#166534">connues (clustering)</text>
+<text x="362" y="4819" fill="#111827" font-weight="700">k-moyennes, classification</text>
+<text x="362" y="4836" fill="#111827" font-weight="700">hiérarchique de Ward, silhouette</text>
+<text x="362" y="4853" font-size="11.5" fill="#4b5563">fiche : classification-non-supervisee</text>
+<rect x="350" y="4883" width="292" height="107" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="362" y="4906" font-size="11.5" font-weight="700" fill="#166534">Tester des centaines de variables (omiques)</text>
+<text x="362" y="4923" fill="#111827" font-weight="700">Prétraitement omique, tests par</text>
+<text x="362" y="4940" fill="#111827" font-weight="700">variable et FDR de</text>
+<text x="362" y="4957" fill="#111827" font-weight="700">Benjamini-Hochberg</text>
+<text x="362" y="4974" font-size="11.5" fill="#4b5563">fiche : omiques-bases</text>
+<rect x="350" y="5254.5" width="292" height="90" rx="8" fill="#f3f4f6" stroke="#374151" stroke-width="1.6"/>
+<text x="362" y="5277.5" font-size="11.5" font-weight="700" fill="#374151">Comparer des groupes sur plusieurs variables</text>
+<text x="362" y="5294.5" font-size="11.5" font-weight="700" fill="#374151">à la fois (multivarié)</text>
+<text x="362" y="5311.5" fill="#111827">Que veux-tu faire avec plusieurs</text>
+<text x="362" y="5328.5" fill="#111827">variables ?</text>
+<rect x="686" y="5004" width="292" height="107" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="698" y="5027" font-size="11.5" font-weight="700" fill="#166534">Tester une différence entre groupes</text>
+<text x="698" y="5044" font-size="11.5" font-weight="700" fill="#166534">(normalité multivariée plausible)</text>
+<text x="698" y="5061" fill="#111827" font-weight="700">MANOVA (Pillai, Wilks,</text>
+<text x="698" y="5078" fill="#111827" font-weight="700">Hotelling-Lawley, Roy)</text>
+<text x="698" y="5095" font-size="11.5" fill="#4b5563">fiche : manova</text>
+<rect x="686" y="5125" width="292" height="107" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="698" y="5148" font-size="11.5" font-weight="700" fill="#166534">Tester une différence entre groupes sans</text>
+<text x="698" y="5165" font-size="11.5" font-weight="700" fill="#166534">hypothèse de normalité (distances)</text>
+<text x="698" y="5182" fill="#111827" font-weight="700">PERMANOVA (pseudo-F par</text>
+<text x="698" y="5199" fill="#111827" font-weight="700">permutations)</text>
+<text x="698" y="5216" font-size="11.5" fill="#4b5563">fiche : permanova</text>
+<rect x="686" y="5246" width="292" height="107" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="698" y="5269" font-size="11.5" font-weight="700" fill="#166534">Savoir quelles combinaisons séparent les</text>
+<text x="698" y="5286" font-size="11.5" font-weight="700" fill="#166534">groupes et classer</text>
+<text x="698" y="5303" fill="#111827" font-weight="700">Analyse discriminante linéaire avec</text>
+<text x="698" y="5320" fill="#111827" font-weight="700">validation croisée</text>
+<text x="698" y="5337" font-size="11.5" fill="#4b5563">fiche : analyse-discriminante</text>
+<rect x="686" y="5367" width="292" height="107" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="698" y="5390" font-size="11.5" font-weight="700" fill="#166534">Cartographier des distances entre</text>
+<text x="698" y="5407" font-size="11.5" font-weight="700" fill="#166534">échantillons</text>
+<text x="698" y="5424" fill="#111827" font-weight="700">MDS classique (cmdscale) et MDS</text>
+<text x="698" y="5441" fill="#111827" font-weight="700">itératif</text>
+<text x="698" y="5458" font-size="11.5" fill="#4b5563">fiche : mds</text>
+<rect x="686" y="5488" width="292" height="107" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="698" y="5511" font-size="11.5" font-weight="700" fill="#166534">Relier deux ensembles de variables</text>
+<text x="698" y="5528" font-size="11.5" font-weight="700" fill="#166534">(corrélation canonique)</text>
+<text x="698" y="5545" fill="#111827" font-weight="700">Corrélation canonique (avec</text>
+<text x="698" y="5562" fill="#111827" font-weight="700">permutation)</text>
+<text x="698" y="5579" font-size="11.5" fill="#4b5563">fiche : correlation-canonique</text>
+<rect x="350" y="5609" width="292" height="124" rx="18" fill="#dcf0e2" stroke="#166534" stroke-width="1.6"/>
+<text x="362" y="5632" font-size="11.5" font-weight="700" fill="#166534">Tests sur tableaux binaires avancés</text>
+<text x="362" y="5649" font-size="11.5" font-weight="700" fill="#166534">(plusieurs méthodes, tendance, strates)</text>
+<text x="362" y="5666" fill="#111827" font-weight="700">Q de Cochran, tendance de</text>
+<text x="362" y="5683" fill="#111827" font-weight="700">Cochran-Armitage,</text>
+<text x="362" y="5700" fill="#111827" font-weight="700">Cochran-Mantel-Haenszel</text>
+<text x="362" y="5717" font-size="11.5" fill="#4b5563">fiche : tableaux-categoriels-avances</text>
+</svg>
